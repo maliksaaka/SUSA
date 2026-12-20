@@ -567,6 +567,188 @@ body[data-r=about]{--mbg:#fff;--mfg:#6E0F1A;--ml1:rgba(110,15,26,.12);--ml2:rgba
 #hd.open{color:var(--mfg)}header .l{position:relative;z-index:42}#tog{flex-direction:row!important;font-size:11px!important;letter-spacing:.16em!important;text-transform:uppercase;line-height:1!important;white-space:nowrap}#tog>span{display:inline-block!important;margin:0!important}#tog .bars{display:inline-grid!important}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .head.hmin{min-height:0!important;padding:150px 40px 36px!important;justify-content:flex-end}@media(max-width:760px){.head.hmin{padding:112px 20px 24px!important}}
+</style>
+<style id="tidal-v2">
+/* ===== SUSA x Tidal Rewind v3: white gallery editorial + 3D globe + clean W&B players ===== */
+:root{--tw-bg:#FAFAFA;--tw-ink:#000;--tw-grey:#E0E0E0;--tw-mute:#767676;--tw-line:rgba(0,0,0,.11);--tw-mono:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace}
+html{background:var(--tw-bg)!important}
+body,body[data-r]{background:var(--tw-bg)!important;color:var(--tw-ink)!important;font-family:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif}
+body[data-r=music],body[data-r=podcast]{background:#fff!important;color:#000!important}
+body::after,body::before,#bgx,.pz3{display:none!important}
+body{--mbg:#FAFAFA!important;--mfg:#000!important}
+::selection{background:#000;color:#FAFAFA}
+
+/* characters and figures: gone */
+.art,#pet,.slamb,.pdfig,.pdbadge,.amp-skins img,#hv,img[src*="lamb-"],img[src*="satyr"],img[src*="bear-"],img[src*="bunny"],img[src*="poodle"],img[src*="fluffcat"],img[src*="cow-"],img[src*="pig-"],img[src*="/img/cat-"],img[src*="ballgag"]{display:none!important}
+
+/* header: Tidal pill navigation */
+header#hd{padding:14px 24px!important;color:#000;align-items:center}
+header::before{background:linear-gradient(var(--tw-bg),color-mix(in srgb,var(--tw-bg) 72%,transparent) 55%,transparent)!important}
+body[data-r=music] header::before,body[data-r=podcast] header::before{background:linear-gradient(#fff,rgba(255,255,255,.72) 55%,transparent)!important}
+header .l{position:absolute!important;left:24px;top:50%;transform:translateY(-50%);z-index:42}
+header .l .tag{display:none!important}
+#mk{width:auto!important;height:auto!important;display:block;animation:none!important;transform:none!important}
+#mks{display:block;transform:none!important;animation:none!important}
+#mark{display:none!important}
+#mks::after{content:'SUSA';display:block;font-family:var(--tw-mono);font-size:13px;letter-spacing:.08em;line-height:1;color:#000}
+#tog{position:absolute;left:50%;top:14px;transform:translateX(-50%);display:flex!important;align-items:center;gap:0;background:var(--tw-grey);border-radius:999px;padding:0!important;height:38px;color:#000!important;z-index:43;font-family:var(--tw-mono)!important}
+#tog .lbl{font-family:var(--tw-mono);font-size:12px!important;letter-spacing:.05em!important;padding:0 18px}
+#tog .bars{display:none!important}
+#hd.open #tog{background:#000}
+#hd.open #tog .lbl{color:#fff}
+nav#nav{background:var(--tw-bg)!important;color:#000!important}
+nav#nav a{font-family:'Instrument Sans',sans-serif!important;font-style:normal!important;font-weight:500!important;color:#000!important;letter-spacing:-.03em!important}
+nav#nav a::before{display:none!important}
+nav#nav a:hover{font-family:'Instrument Sans',sans-serif!important;font-style:normal!important}
+.mfoot{font-family:var(--tw-mono)}
+.pb8,.side{display:none!important}
+@media(min-width:900px){
+ #tog{display:none!important}
+ header nav#nav{position:fixed!important;top:14px!important;left:50%!important;right:auto!important;bottom:auto!important;transform:translateX(-50%)!important;width:auto!important;height:38px!important;display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;gap:2px!important;padding:3px!important;background:var(--tw-grey)!important;border-radius:999px!important;opacity:1!important;visibility:visible!important;inset:auto;z-index:43;overflow:visible!important}
+ header nav#nav::before,header nav#nav::after{display:none!important}
+ header nav#nav a{font-family:var(--tw-mono)!important;font-size:12px!important;font-weight:400!important;letter-spacing:.05em!important;text-transform:uppercase;line-height:32px!important;padding:0 13px!important;border-radius:999px;opacity:1!important;transform:none!important;margin:0!important;white-space:nowrap;transition:background .25s ease}
+ header nav#nav a:hover,header nav#nav a.on{background:#fff}
+ header nav#nav .mfoot{display:none!important}
+}
+
+/* typography + compact parenthesized page headers matching cover-page label */
+.cap,.yr,.arch-n,.d,.snl,.tags,.links,.note,.meta,.pdarch,#amcount{font-family:var(--tw-mono)!important;letter-spacing:.05em!important;font-weight:400}
+.head{min-height:0!important;padding:92px 40px 22px!important;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.head .word,.tw-page-head,.bio .word,.nf .word{font-family:var(--tw-mono)!important;font-size:clamp(12px,1.05vw,16px)!important;font-weight:400!important;font-style:normal!important;letter-spacing:.05em!important;text-transform:uppercase!important;line-height:1.2!important;color:#000!important;margin:0!important}
+.bio .word{margin:0 0 22px!important;text-align:left}
+.tw-page-head{display:block;text-align:center;padding:82px 24px 0}
+.wrap{max-width:980px}
+.list,.list li{border-color:var(--tw-line)!important}
+.list li .t,.arch-l .t{font-family:'Instrument Sans',sans-serif;font-weight:500;letter-spacing:-.015em}
+.yr{font-family:'Instrument Serif',serif!important;letter-spacing:0!important;font-size:20px!important}
+.arch-n{margin:0!important;opacity:.6}
+.pb{border-color:currentColor}
+#amcount{display:none!important}
+
+/* episode page: compact episode number + crisp 1-2 line title */
+.epg{padding-top:92px!important}
+.epno{display:block!important;font-family:var(--tw-mono)!important;font-size:13px!important;font-weight:400!important;font-style:normal!important;letter-spacing:.06em!important;line-height:1!important;color:#000!important;opacity:.5!important;margin:22px 0 8px!important}
+.epbar{margin:0 0 18px!important}
+.ept{font-family:'Instrument Sans',sans-serif!important;font-size:clamp(24px,2.8vw,36px)!important;font-weight:500!important;font-style:normal!important;letter-spacing:-.025em!important;line-height:1.12!important;max-width:34ch!important;margin:0 0 18px!important;color:#000!important}
+.epn{font-family:'Instrument Sans',sans-serif}
+.pq{font-family:'Instrument Serif',serif}
+
+/* about + writing */
+.about{padding-top:92px!important}
+.biot{font-family:'Instrument Sans',sans-serif}
+body[data-r=about]{color:#000!important}
+
+/* bottom player: clean white bar, mono labels */
+#player{background:rgba(250,250,250,.94)!important;color:#000!important;border-top:1px solid var(--tw-line)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#player .cap,#player #pt,#player #tm{font-family:var(--tw-mono)!important;letter-spacing:.04em!important;font-size:11px!important}
+#player #pp{border-color:#000!important;color:#000!important}
+#player #bar{background:rgba(0,0,0,.12)!important}
+#player #fill{background:#000!important}
+
+/* podcast + music players: clean white & black, matching fonts, 3D depth & scrollability intact */
+.mxs{padding:20px 24px 32px!important}
+.mxp{--ink:#000!important;background:#fff!important;color:#000!important;border:1px solid rgba(0,0,0,.09)!important;box-shadow:0 28px 68px -28px rgba(0,0,0,.22),0 2px 12px rgba(0,0,0,.06)!important}
+.mxp .rail{border-right:1px solid rgba(0,0,0,.09)!important}
+.mxp .rail button:hover,.mxp .rail button.on{background:rgba(0,0,0,.06)!important;color:#000!important}
+.mxp .arw button{border-color:rgba(0,0,0,.15)!important;background:#fff!important;color:#000!important}
+.mxp .cv .im{box-shadow:0 18px 34px -16px rgba(0,0,0,.38),0 2px 6px rgba(0,0,0,.08)!important;background:#f0f0f0!important}
+.mxp .cv:hover .im,.mxp .cv:focus-visible .im{box-shadow:0 28px 44px -18px rgba(0,0,0,.44),0 2px 6px rgba(0,0,0,.1)!important}
+.mxp .tl img,#np img{background:#f0f0f0!important}
+.mxp .tl li:hover{background:rgba(0,0,0,.04)!important}
+.mxp .tl li.on{background:#fff!important;box-shadow:0 12px 28px -14px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)!important}
+.mxp .sv .sl{box-shadow:0 16px 30px -16px rgba(0,0,0,.42)!important}
+.mxp .mxl li{border-bottom-color:rgba(0,0,0,.09)!important}
+.mxp .mxm{scrollbar-color:rgba(0,0,0,.22) transparent!important}
+#np{border-top:1px solid rgba(0,0,0,.09)!important;background:rgba(255,255,255,.9)!important;color:#000!important}
+#np .nc button:hover{background:rgba(0,0,0,.07)!important}
+#np .nc .pp{background:#000!important;color:#fff!important}
+#np input[type=range]{background:linear-gradient(#000,#000) 0/var(--p,0%) 100% no-repeat,rgba(0,0,0,.16)!important}
+#np input[type=range]::-webkit-slider-thumb{background:#000!important;border-color:#fff!important}
+#np input[type=range]::-moz-range-thumb{background:#000!important;border-color:#fff!important}
+
+.pdp{--pbg:#fff;--ptx:#000;--pac:#000;--tile1:#f4f4f4;--tile2:#e5e5e5;background:#fff!important;color:#000!important;border:1px solid rgba(0,0,0,.09)!important;box-shadow:0 28px 68px -28px rgba(0,0,0,.22),0 2px 12px rgba(0,0,0,.06)!important}
+.pdp[data-skin=noir]{--pbg:#0d0d0d;--ptx:#fff;--pac:#fff;background:#0d0d0d!important;color:#fff!important}
+.pdp .rail{border-right-color:color-mix(in srgb,var(--ptx) 10%,transparent)!important}
+.pdp .pdnp{border-top:1px solid color-mix(in srgb,var(--ptx) 10%,transparent)!important;background:color-mix(in srgb,var(--pbg) 92%,transparent)!important}
+.pdp .pdnp .tb.big{background:var(--ptx)!important;color:var(--pbg)!important}
+.pdp .pdl li.on{background:var(--pbg)!important;box-shadow:0 12px 28px -14px rgba(0,0,0,.25),0 0 0 1px color-mix(in srgb,var(--ptx) 8%,transparent)!important}
+
+.rail .lg{font-family:'Instrument Sans',sans-serif!important;font-style:normal!important;font-weight:500!important;letter-spacing:-.03em!important;color:inherit!important}
+.rail .by,.rail button,.rail .pdtabs button,.mxp .cap,.pdp .cap,.pdnp small,.pdnp .pdtm,.mxp small,.mxs small,.pdl li .d,.pdl li .n,.pdl li a,.car .cv small,.tl .ixw,.tl .du,#np .ns{font-family:var(--tw-mono)!important;letter-spacing:.04em!important}
+.mxp h2,.pdp h2,.car .cv b,.pdl li .pt,.mxp .trk b,.tl .tt,.pdnp b,#np .nt b{font-family:'Instrument Sans',sans-serif!important;font-weight:500!important;letter-spacing:-.015em!important}
+.amp-skins button{background:var(--sw)!important}
+
+/* ---------- Intro: Tidal Rewind 3D spinning globe ---------- */
+body[data-r=home]{overflow:hidden;padding-bottom:56px}
+body[data-r=home] main{padding:0!important;min-height:0}
+.tw-intro{position:relative;height:calc(100svh - 56px);overflow:hidden;background:var(--tw-bg)}
+.tw-stage{position:absolute;inset:0;z-index:0;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;isolation:isolate}
+.tw-stage.drag{cursor:grabbing}
+.tw-stage img{position:absolute;left:0;top:0;object-fit:cover;opacity:0;visibility:hidden;pointer-events:auto;cursor:pointer;-webkit-user-drag:none;border-radius:0;transform-origin:center;box-shadow:0 10px 26px -14px rgba(0,0,0,.22)}
+@media(prefers-reduced-motion:no-preference){.tw-stage img{will-change:transform,opacity}}
+@media(prefers-reduced-motion:reduce){.tw-stage{cursor:default}}
+.tw-stage img.on{visibility:visible}
+.tw-lab{position:absolute;top:46.5%;transform:translateY(-50%);z-index:2;font-family:var(--tw-mono);font-size:clamp(12px,1.05vw,16px);letter-spacing:.05em;text-transform:uppercase;color:#000;pointer-events:none;white-space:nowrap}
+.tw-lab.l{left:max(24px,3vw)}
+.tw-cta{position:absolute;left:50%;bottom:clamp(22px,5vh,52px);transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:12px}
+.tw-tip{font-family:var(--tw-mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:#000;background:rgba(250,250,250,.92);padding:4px 10px;opacity:0;transition:opacity .25s ease;white-space:nowrap;max-width:80vw;overflow:hidden;text-overflow:ellipsis}
+.tw-tip.show{opacity:1}
+.tw-btn{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff!important;border-radius:999px;padding:15px 24px;font-family:var(--tw-mono);font-size:13px;letter-spacing:.05em;text-transform:uppercase;line-height:1;text-decoration:none;transition:transform .3s cubic-bezier(.2,.7,.2,1),background .3s}
+.tw-btn i{display:inline-block;width:7px;height:7px;border-right:1.5px solid #fff;border-bottom:1.5px solid #fff;transform:rotate(-45deg);margin-left:2px}
+@media(prefers-reduced-motion:no-preference){.tw-btn:hover{transform:scale(1.04)}.tw-intro.leave .tw-stage{transition:opacity .5s ease,transform .6s cubic-bezier(.4,0,.2,1);opacity:0;transform:scale(1.08)}.tw-intro.leave .tw-cta,.tw-intro.leave .tw-lab{transition:opacity .35s ease;opacity:0}}
+.tw-btn:focus-visible{outline:2px solid #000;outline-offset:3px}
+@media(max-width:760px){
+ header#hd{padding:12px 16px!important}
+ header .l{left:50%;transform:translate(-50%,-50%)}
+ #tog{left:16px;transform:none;top:12px}
+ .head{padding:80px 20px 16px!important}
+ .tw-page-head{padding:76px 16px 0}
+ .mxs{padding:16px 8px 12px!important}
+ .epg{padding-top:82px!important}
+ .tw-lab.l{top:auto;bottom:clamp(94px,14vh,126px);left:16px;right:16px;transform:none;text-align:center}
+ .tw-cta{bottom:clamp(20px,4.5vh,40px)}
+}
+
+/* ===== v4: single right-side MENU dropdown on every size ===== */
+#tog{position:absolute!important;left:auto!important;right:24px!important;top:14px!important;transform:none!important;display:inline-flex!important;align-items:center!important;justify-content:center;background:var(--tw-grey)!important;border-radius:999px!important;padding:0!important;height:36px!important;min-width:84px;color:#000!important;z-index:45!important;cursor:pointer;transition:background .25s ease}
+#tog .lbl{font-family:var(--tw-mono)!important;font-size:12px!important;font-weight:400!important;letter-spacing:.08em!important;text-transform:uppercase;padding:0 18px!important;color:inherit!important}
+#tog:hover{background:#d4d4d4!important}
+#tog:focus-visible{outline:2px solid #000;outline-offset:3px}
+#hd.open #tog{background:#000!important}
+#hd.open #tog .lbl{color:#fff!important}
+header .l{left:24px!important;transform:translateY(-50%)!important}
+header nav#nav{position:fixed!important;top:60px!important;right:24px!important;left:auto!important;bottom:auto!important;transform:none!important;width:208px!important;height:auto!important;max-height:calc(100svh - 76px)!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;padding:6px!important;margin:0!important;background:#fff!important;color:#000!important;border:1px solid rgba(0,0,0,.08)!important;border-radius:14px!important;box-shadow:0 18px 44px -18px rgba(0,0,0,.22),0 2px 8px rgba(0,0,0,.04)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;overflow:auto!important;z-index:44!important;opacity:0!important;visibility:hidden!important;transform-origin:top right;transition:opacity .2s ease,visibility 0s .2s!important;counter-reset:none}
+header nav#nav::before,header nav#nav::after{display:none!important}
+#hd.open nav#nav{opacity:1!important;visibility:visible!important;transition:opacity .2s ease,visibility 0s!important}
+header nav#nav a{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;font-family:var(--tw-mono)!important;font-style:normal!important;font-size:12px!important;font-weight:400!important;letter-spacing:.06em!important;text-transform:uppercase!important;line-height:1!important;color:#000!important;text-decoration:none;padding:12px 12px!important;margin:0!important;border-radius:9px!important;background:none!important;opacity:1!important;transform:none!important;transition:background .18s ease!important;transition-delay:0s!important;white-space:nowrap}
+header nav#nav a::before{display:none!important}
+header nav#nav a:hover,header nav#nav a:focus-visible{background:#F1F1F1!important;font-family:var(--tw-mono)!important;font-style:normal!important;font-weight:400!important;letter-spacing:.06em!important}
+header nav#nav a:focus-visible{outline:none;box-shadow:inset 0 0 0 1.5px #000}
+header nav#nav a.on::after,header nav#nav a[aria-current]::after{content:""!important;width:5px!important;height:5px!important;border-radius:50%;background:#000;margin:0 2px 0 0!important;align-self:center}
+header nav#nav .mfoot{display:none!important}
+html.mopen,html.mopen body{overflow:auto!important}
+@media(prefers-reduced-motion:no-preference){header nav#nav{transform:translateY(-6px)!important;transition:opacity .2s ease,transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s .24s!important}#hd.open nav#nav{transform:none!important;transition:opacity .2s ease,transform .24s cubic-bezier(.2,.7,.2,1),visibility 0s!important}}
+@media(max-width:760px){
+ header .l{left:16px!important}
+ #tog{right:16px!important;top:12px!important}
+ header nav#nav{top:56px!important;right:16px!important;width:200px!important}
+}
+
+/* ===== v4b: no bottom pill; red ENTER > on the right of the globe ===== */
+.tw-tip{position:absolute;left:50%;bottom:clamp(22px,5vh,52px);transform:translateX(-50%);z-index:3;pointer-events:none}
+a.tw-lab.r{left:auto;right:max(24px,3vw);z-index:3;pointer-events:auto;display:inline-flex;align-items:baseline;gap:7px;background:none!important;border-radius:0;padding:6px 0;color:#AD100F!important;font-family:var(--tw-mono);font-size:clamp(12px,1.05vw,16px);font-weight:400;letter-spacing:.05em;line-height:1.2;text-decoration:none;text-underline-offset:5px;text-decoration-thickness:1px;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+a.tw-lab.r i{font-style:normal;display:inline-block;border:0;width:auto;height:auto;transform:none;margin:0;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+@media(prefers-reduced-motion:no-preference){a.tw-lab.r:hover{text-decoration:underline}a.tw-lab.r:hover i{transform:translateX(3px)}}
+a.tw-lab.r:focus-visible{outline:2px solid #AD100F;outline-offset:4px}
+@media(max-width:760px){
+ .tw-lab.l{bottom:clamp(96px,14vh,128px)!important}
+ a.tw-lab.r{top:auto;bottom:clamp(58px,9vh,86px);left:16px;right:16px;transform:none;justify-content:center;text-align:center}
+ .tw-tip{bottom:clamp(16px,3vh,28px)}
+}
+@media(max-width:760px) and (prefers-reduced-motion:no-preference){a.tw-lab.r:hover{transform:none}}
+
+/* ===== v5: hide SUSA wordmark on the homepage only ===== */
+body[data-r=home] header .l{visibility:hidden!important;pointer-events:none!important}
 </style></head><body data-r="home">
 <header id="hd"><div class="pb8" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="l"><a href="/" data-link aria-label="Home"><span id="mk"><span id="mks"><svg id="mark" viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text fill="currentColor" font-size="10.5" font-weight="500" letter-spacing="3.2"><textPath href="#c">SUBTLE URBAN SEX APPEAL ·</textPath></text></svg></span></span></a><span class="cap tag">[the greatest show on earth]</span></div>
 <button id="tog" class="cap" type="button" aria-expanded="false" aria-controls="nav"><span class="lbl">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
@@ -580,6 +762,283 @@ body[data-r=about]{--mbg:#fff;--mfg:#6E0F1A;--ml1:rgba(110,15,26,.12);--ml2:rgba
 <audio id="au" preload="metadata" crossorigin="anonymous"></audio>
 <script src="/config.js"></script>
 <script src="/data.js?v=20261022b"></script>
+<script id="tidal-v2-js">
+// SUSA cover-art 3D globe: faithful vanilla-JS recreation of Tidal Rewind's turning 3D sphere
+// with continuous diagonal orbit, breathing wave, depth-size contrast, and enhanced mouse steering.
+window.TidalWorld=(()=>{
+const RMQ=matchMedia('(prefers-reduced-motion: reduce)');
+const E=(window.SUSA&&window.SUSA.episodes)||[];
+const intro=()=>'<section class="tw-intro" id="twIntro" aria-label="Subtle Urban Sex Appeal"><div class="tw-stage" id="twStage" aria-hidden="true"></div><p class="tw-lab l">Subtle Urban Sex Appeal</p><a class="tw-lab r tw-btn" data-link data-enter href="/podcast">Enter <i aria-hidden="true">&gt;</i></a><span class="tw-tip" id="twTip" aria-hidden="true"></span></section>';
+let stop=null;
+
+const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+
+function covers(){
+ const seen=new Set(),out=[];
+ for(let i=0;i<E.length;i++){
+  const e=E[i];
+  if(e&&e.art&&!seen.has(e.art)){seen.add(e.art);out.push({src:e.art,slug:e.slug,title:e.title})}
+ }
+ const r=rng(20261219);
+ for(let i=out.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
+ return out.slice(0,56);
+}
+
+// Fixed tilted diagonal axis (exact Tidal Rewind axis: x=-.5, y=.82, z=.28 normalized)
+const AX_RAW={x:-.5,y:.82,z:.28};
+const AX_LEN=Math.hypot(AX_RAW.x,AX_RAW.y,AX_RAW.z);
+const AX={x:AX_RAW.x/AX_LEN,y:AX_RAW.y/AX_LEN,z:AX_RAW.z/AX_LEN};
+const BREATH_AMT=.09,BREATH_SEC=4,DIAG_NORM=Math.hypot(1,.6)*1.027;
+
+function mount(){
+ if(stop){stop();stop=null}
+ const stage=document.getElementById('twStage');if(!stage)return;
+ const tip=document.getElementById('twTip');
+ const C=covers(),N=C.length;
+ if(!N)return;
+
+ let elapsed=0,introElapsed=0,introFinished=RMQ.matches;
+ let yaw=.35,pitch=-.12,last=null,dirty=true,raf=0,hover=-1;
+ let pointer={x:0,y:0,sx:0,sy:0,active:false,lastX:null,lastY:null};
+ let tilt={x:0,y:0},vel={x:0,y:0},drag=null,moved=0;
+
+ const items=C.map((c,i)=>{
+  const im=new Image();
+  im.alt='';im.decoding='async';im.draggable=false;im.dataset.slug=c.slug;
+  const it={im,index:i,readyAt:null,failed:false,point:null,w:0,h:0,lastT:'',lastO:'',lastZ:''};
+  const onReady=()=>{if(im.naturalWidth){if(it.readyAt===null)it.readyAt=elapsed;dirty=true}};
+  im.addEventListener('load',onReady,{once:true});
+  im.addEventListener('error',()=>{it.failed=true;im.hidden=true},{once:true});
+  stage.appendChild(im);
+  im.src=c.src;
+  if(im.complete)onReady();
+  return it;
+ });
+
+ // Fibonacci sphere distribution (exact Tidal formula)
+ const ga=Math.PI*(3-Math.sqrt(5));
+ items.forEach((it,i)=>{
+  const y=1-2*(i+.5)/N,ring=Math.sqrt(Math.max(0,1-y*y)),a=i*ga;
+  it.point={x:Math.cos(a)*ring,y,z:Math.sin(a)*ring};
+ });
+
+ let W=0,H=0,cx=0,cy=0,radius=0,photoSize=0;
+ function layout(){
+  const r=stage.getBoundingClientRect();
+  W=r.width;H=r.height;
+  const mob=W<=760;
+  let baseR;
+  if(mob){
+   baseR=Math.max(24,Math.min((W-28)/2.44,(H-160)/2.44));
+   radius=baseR*1.18*.86;
+   photoSize=baseR*.31*1.18*.86;
+   cx=W/2;cy=H*.44;
+  }else{
+   baseR=Math.max(24,Math.min(W*.195,H*.37));
+   radius=baseR*1.24*.86;
+   photoSize=baseR*.31*1.24*.86;
+   cx=W/2;cy=H*.50;
+  }
+  items.forEach(it=>{
+   it.w=it.h=photoSize;
+   it.im.style.width=photoSize+'px';
+   it.im.style.height=photoSize+'px';
+   it.lastT='';
+  });
+  dirty=true;
+ }
+ layout();
+
+ function sectionPulse(p,persp){
+  const col=clamp(.5+.5*(p.x-.6*p.y)*persp/DIAG_NORM,0,1);
+  const ph=((elapsed/BREATH_SEC-col*.78)%1+1)%1;
+  return 1-BREATH_AMT*Math.cos(Math.PI*2*ph);
+ }
+
+ function draw(now){
+  raf=0;
+  if(document.hidden){last=null;return}
+  const dt=last===null?0:Math.min(.04,Math.max(0,(now-last)/1000));
+  last=now;
+  const still=RMQ.matches;
+
+  if(!still){
+   const damp=Math.exp(-dt*3.2),ease=1-Math.exp(-dt*4.2);
+   if(items.some(it=>!it.failed&&it.readyAt!==null)){
+    elapsed+=dt;
+    if(!drag){
+     // Opening spin decaying into steady continuous idle rotation (-0.22 rad/s)
+     const boost=introFinished?0:(4.8/1.8)*(Math.exp(-1.8*introElapsed)-Math.exp(-1.8*(introElapsed+dt)));
+     yaw+=-(.22*dt+boost)+dt*vel.x;
+     if(!introFinished){introElapsed+=dt;if(introElapsed>=3.6)introFinished=true}
+     pitch=clamp(pitch+dt*vel.y,-.65,.65);
+     vel.x*=damp;vel.y*=damp;
+    }
+   }
+   tilt.x+=(pointer.x*.46-tilt.x)*ease;
+   tilt.y+=(pointer.y*.30-tilt.y)*ease;
+  }
+
+  if(still&&!dirty)return;
+  dirty=false;
+
+  const yA=yaw+(still?0:tilt.x),pA=pitch+(still?0:tilt.y);
+  const sy=Math.sin(yA),cyA=Math.cos(yA),sp=Math.sin(pA),cp=Math.cos(pA);
+
+  for(let i=0;i<N;i++){
+   const it=items[i];
+   if(it.failed||!it.point||it.readyAt===null)continue;
+   const pt=it.point;
+   const dot=AX.x*pt.x+AX.y*pt.y+AX.z*pt.z,rest=1-cyA;
+   const rx=pt.x*cyA+(AX.y*pt.z-AX.z*pt.y)*sy+AX.x*dot*rest;
+   const ry=pt.y*cyA+(AX.z*pt.x-AX.x*pt.z)*sy+AX.y*dot*rest;
+   const rz=pt.z*cyA+(AX.x*pt.y-AX.y*pt.x)*sy+AX.z*dot*rest;
+   const p={x:rx,y:ry*cp-rz*sp,z:ry*sp+rz*cp};
+
+   const persp=4.4/(4.4-p.z);
+   const depth=(p.z+1)/2;
+   const breath=still?1:sectionPulse(p,persp);
+   const arrival=still?1:clamp((elapsed-it.readyAt-(it.index%7)*.025)/.7,0,1);
+   const enter=1-Math.pow(1-arrival,3);
+
+   let x=cx+p.x*radius*breath*persp;
+   let y=cy+p.y*radius*breath*persp;
+
+   // Tactile pointer repulsion on front-hemisphere covers when sweeping mouse across globe
+   let pushSc=1;
+   if(!still&&pointer.active&&depth>.35){
+    const dx=x-pointer.sx,dy=y-pointer.sy,dist=Math.hypot(dx,dy),rad=photoSize*2.4;
+    if(dist>1&&dist<rad){
+     const k=Math.pow(1-dist/rad,2)*depth;
+     x+=(dx/dist)*k*26;
+     y+=(dy/dist)*k*26;
+     pushSc=1+k*.10;
+    }
+   }
+
+   let sc=(.4+.8*depth)*breath*(still?1:.88+.12*enter)*pushSc;
+   if(i===hover)sc*=1.08;
+
+   const tx=Math.round((x-it.w/2)*20)/20,ty=Math.round((y-it.h/2)*20)/20;
+   const t='translate3d('+tx+'px,'+ty+'px,0) scale('+sc.toFixed(4)+')';
+   const im=it.im;
+   if(t!==it.lastT){im.style.transform=t;it.lastT=t}
+   const op=((.85+.15*depth)*enter).toFixed(3);
+   if(op!==it.lastO){im.style.opacity=op;it.lastO=op}
+   const zi=String(Math.round(depth*1000)+(i===hover?2000:0));
+   if(zi!==it.lastZ){im.style.zIndex=zi;it.lastZ=zi}
+   if(enter>.01)im.classList.add('on');
+  }
+
+  if(!still&&!document.hidden)raf=requestAnimationFrame(draw);
+ }
+
+ function kick(){if(!raf){last=null;raf=requestAnimationFrame(draw)}}
+ kick();
+
+ const setHover=i=>{
+  if(i===hover)return;
+  hover=i;
+  if(tip){
+   if(i>=0){tip.textContent=C[i].title;tip.classList.add('show')}
+   else tip.classList.remove('show');
+  }
+  if(RMQ.matches){dirty=true;draw(performance.now())}
+ };
+
+ const onOver=e=>{
+  const im=e.target&&e.target.closest?e.target.closest('.tw-stage img'):null;
+  setHover(im?items.findIndex(it=>it.im===im):-1);
+ };
+
+ const onDown=e=>{
+  if((e.pointerType==='mouse'&&e.button!==0)||!e.isPrimary||RMQ.matches)return;
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,at:e.timeStamp};
+  moved=0;introFinished=true;vel.x=0;vel.y=0;
+  stage.classList.add('drag');
+  if(stage.setPointerCapture)stage.setPointerCapture(e.pointerId);
+ };
+
+ const onStageMove=e=>{
+  if(RMQ.matches||!drag||drag.id!==e.pointerId)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  moved+=Math.abs(dx)+Math.abs(dy);
+  const factor=1.7/Math.max(100,radius),dt=Math.max(8,e.timeStamp-drag.at)/1000;
+  yaw+=dx*factor;
+  pitch=clamp(pitch+dy*factor*.6,-.65,.65);
+  vel.x=clamp(dx*factor/dt,-1.6,1.6);
+  vel.y=clamp(dy*factor*.6/dt,-.7,.7);
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,at:e.timeStamp};
+  dirty=true;kick();
+ };
+
+ const onWinMove=e=>{
+  if(e.pointerType!=='mouse'||RMQ.matches||document.hidden)return;
+  const r=stage.getBoundingClientRect();
+  const sx=e.clientX-r.left,sy=e.clientY-r.top;
+  const nx=clamp((e.clientX/innerWidth)*2-1,-1,1);
+  const ny=clamp((e.clientY/innerHeight)*2-1,-1,1);
+  if(pointer.lastX!==null&&!drag){
+   const dx=e.clientX-pointer.lastX,dy=e.clientY-pointer.lastY;
+   vel.x=clamp(vel.x+dx*.0045,-1.5,1.5);
+   vel.y=clamp(vel.y+dy*.0028,-.55,.55);
+   introFinished=true;
+  }
+  pointer={x:nx,y:ny,sx,sy,active:true,lastX:e.clientX,lastY:e.clientY};
+  kick();
+ };
+
+ const onUp=e=>{
+  if(!drag||drag.id!==e.pointerId)return;
+  drag=null;stage.classList.remove('drag');
+  if(stage.hasPointerCapture&&stage.hasPointerCapture(e.pointerId))stage.releasePointerCapture(e.pointerId);
+  if(moved<6){
+   const el=document.elementFromPoint(e.clientX,e.clientY);
+   const im=el&&el.closest?el.closest('.tw-stage img'):null;
+   if(im&&im.dataset.slug){history.pushState({},'','/podcast/'+im.dataset.slug);dispatchEvent(new PopStateEvent('popstate'))}
+  }
+ };
+
+ const resetInput=()=>{
+  pointer={x:0,y:0,sx:0,sy:0,active:false,lastX:null,lastY:null};
+  if(drag&&stage.hasPointerCapture&&stage.hasPointerCapture(drag.id))stage.releasePointerCapture(drag.id);
+  drag=null;stage.classList.remove('drag');setHover(-1);
+ };
+
+ stage.addEventListener('pointerover',onOver);
+ stage.addEventListener('pointerdown',onDown);
+ stage.addEventListener('pointermove',onStageMove,{passive:true});
+ stage.addEventListener('pointerup',onUp);
+ stage.addEventListener('pointercancel',resetInput);
+ stage.addEventListener('pointerleave',()=>{setHover(-1);pointer.active=false;pointer.lastX=null;pointer.lastY=null});
+ addEventListener('pointermove',onWinMove,{passive:true});
+ const onResize=()=>{layout();if(RMQ.matches)draw(performance.now())};
+ addEventListener('resize',onResize,{passive:true});
+ const onVis=()=>{if(!document.hidden){last=null;kick()}};
+ document.addEventListener('visibilitychange',onVis);
+ const onRM=()=>{resetInput();tilt={x:0,y:0};introFinished=true;if(RMQ.matches){yaw=.35;pitch=-.12}dirty=true;kick()};
+ RMQ.addEventListener('change',onRM);
+
+ stop=()=>{
+  cancelAnimationFrame(raf);
+  removeEventListener('pointermove',onWinMove);
+  removeEventListener('resize',onResize);
+  document.removeEventListener('visibilitychange',onVis);
+  RMQ.removeEventListener('change',onRM);
+ };
+}
+
+document.addEventListener('click',e=>{const a=e.target.closest('[data-enter]');if(!a||RMQ.matches)return;const s=document.getElementById('twIntro');if(s)s.classList.add('leave')},true);
+return {intro,mount,unmount(){if(stop){stop();stop=null}}};
+})();
+
+// v4: close the MENU dropdown on outside click / tap
+(function(){
+var hd=document.getElementById('hd'),nav=document.getElementById('nav'),btn=document.getElementById('tog');if(!hd||!nav||!btn)return;
+document.addEventListener('pointerdown',function(e){if(!hd.classList.contains('open'))return;if(nav.contains(e.target)||btn.contains(e.target))return;if(window.susaMenu)window.susaMenu(false)},true);
+})();
+</script>
 <script src="https://w.soundcloud.com/player/api.js"></script>
 <script>
 const D=window.SUSA,$=s=>document.querySelector(s),au=$('#au');
@@ -597,17 +1056,17 @@ function fillNote(){const p=document.getElementById('epn');if(!p)return;const n=
 // pull quote: an exact sentence lifted from the note (longest full sentence of 6+ words, not the first)
 function pullQ(t){const ss=t.match(/[^.!?]+(?:\.(?=\S)[^.!?]*)*[.!?]+(?=\s+[A-Z"']|$)/g)||[];const c=ss.map(x=>x.trim()).filter((x,k)=>k>0&&x.split(/\s+/).length>=6&&x.length<=200&&t.includes(x));return c.sort((a,b)=>b.length-a.length)[0]||''}
 const V={
-home:()=>`<section id="hero"><svg id="arch" viewBox="0 0 400 220"><defs><path id="a" d="M40,200 A160,160 0 0,1 360,200"/></defs><text fill="#F4ECDC" font-size="22" font-weight="500" letter-spacing="6" text-anchor="middle"><textPath href="#a" startOffset="50%">SUBTLE URBAN SEX APPEAL</textPath></text></svg><img id="pet" alt="${PETN[PETS[petI]]} figure, SUSA" src="/img/${PETS[petI]}-cream.png"></section>`,
-writing:()=>`<section class="head hmin"><h1 class="vh">Writing</h1><p class="cap" style="opacity:.75">[essays / substack]</p></section>`+`<div class="wrap"><ul class="list">${D.writing.map(w=>`<li><a class="t" href="${w.url}" target="_blank" rel="noopener">${esc(w.title)}${w.sub?`<small>${esc(w.sub)}</small>`:''}</a><span class="cap d">${fd(w.date)}</span></li>`).join('')}</ul><p class="note cap"><a class="u" href="https://saakamalik.substack.com/" target="_blank" rel="noopener">Subscribe on Substack &rarr;&#xFE0E;</a></p></div>`,
-podcast:()=>`<h1 class="vh">Podcast</h1>`+ampHTML(),
-archive:()=>{let y='',h='';D.episodes.forEach((e,i)=>{const yy=e.date.slice(0,4);if(yy!==y){h+=(y?'</ul>':'')+`<p class="cap yr">[${yy}]</p><ul class="list arch-l">`;y=yy}h+=`<li><div class="row"><span class="no">${String(D.episodes.length-i).padStart(3,'0')}</span><button class="pb" data-ep="${i}" data-key="ep:${e.mp3}" aria-label="Play"><i class="ic pl"></i></button><a class="t" data-link href="/podcast/${e.slug}">${esc(e.title)}</a><span class="cap d">${fd(e.date)}</span></div></li>`});return head('archive','satyr-cream.png')+`<div class="wrap"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; podcast</a></p><p class="cap arch-n">${D.episodes.length} episodes, newest first</p>${h}</ul></div>`},
-ep:s=>{const i=D.episodes.findIndex(e=>e.slug===s),e=D.episodes[i];return head('podcast','satyr-cream.png')+`<article class="wrap epg"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><span class="epno" aria-hidden="true">${String(D.episodes.length-i).padStart(3,'0')}</span><span class="epbar" aria-hidden="true"><span id="epfill" data-key="ep:${e.mp3}"></span></span><h2 class="ept">${esc(e.title)}</h2><div class="epm"><button class="pb" data-ep="${i}" data-key="ep:${e.mp3}" aria-label="Play"><i class="ic pl"></i></button><span class="cap d">${fd(e.date)}</span></div><blockquote class="pq rv" id="pq" hidden></blockquote><p class="cap snl rv">[show notes]</p><p class="epn ld rv" id="epn" data-s="${e.slug}">&nbsp;</p><ul class="tags cap">${(e.tags||[]).map(t=>TC[tsl(t)]>1?`<li><a class="u" data-link href="/podcast/tag/${tsl(t)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('')}</ul><div class="links cap"><a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Spotify &rarr;&#xFE0E;</a><a class="u" href="${APPLE}" target="_blank" rel="noopener">Apple<span class="dsk"> Podcasts</span> &rarr;&#xFE0E;</a><a class="u" href="${PATREON}" target="_blank" rel="noopener">Patreon &rarr;&#xFE0E;</a></div></article>`},
-tag:s=>{const t=tagName(s);return head('podcast','satyr-cream.png')+`<div class="wrap"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><h2 class="ept">${esc(t)}</h2><ul class="list">${D.episodes.map((e,i)=>(e.tags||[]).some(x=>tsl(x)===s)?epLi(e,i):'').join('')}</ul></div>`},
-music:()=>mxApp(),
+home:()=>window.TidalWorld?TidalWorld.intro():`<section id="hero"></section>`,
+writing:()=>`<section class="head hmin"><h1 class="word">(writing)</h1></section>`+`<div class="wrap"><ul class="list">${D.writing.map(w=>`<li><a class="t" href="${w.url}" target="_blank" rel="noopener">${esc(w.title)}${w.sub?`<small>${esc(w.sub)}</small>`:''}</a><span class="cap d">${fd(w.date)}</span></li>`).join('')}</ul><p class="note cap"><a class="u" href="https://saakamalik.substack.com/" target="_blank" rel="noopener">Subscribe on Substack &rarr;&#xFE0E;</a></p></div>`,
+podcast:()=>`<h1 class="tw-page-head">(podcast)</h1>`+ampHTML(),
+archive:()=>{let y='',h='';D.episodes.forEach((e,i)=>{const yy=e.date.slice(0,4);if(yy!==y){h+=(y?'</ul>':'')+`<p class="cap yr">[${yy}]</p><ul class="list arch-l">`;y=yy}h+=`<li><div class="row"><span class="no">${String(D.episodes.length-i).padStart(3,'0')}</span><button class="pb" data-ep="${i}" data-key="ep:${e.mp3}" aria-label="Play"><i class="ic pl"></i></button><a class="t" data-link href="/podcast/${e.slug}">${esc(e.title)}</a><span class="cap d">${fd(e.date)}</span></div></li>`});return `<section class="head hmin"><h1 class="word">(archive)</h1></section>`+`<div class="wrap"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; podcast</a></p>${h}</ul></div>`},
+ep:s=>{const i=D.episodes.findIndex(e=>e.slug===s),e=D.episodes[i];return `<article class="wrap epg"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><span class="epno" aria-hidden="true">${String(D.episodes.length-i).padStart(3,'0')}</span><span class="epbar" aria-hidden="true"><span id="epfill" data-key="ep:${e.mp3}"></span></span><h2 class="ept">${esc(e.title)}</h2><div class="epm"><button class="pb" data-ep="${i}" data-key="ep:${e.mp3}" aria-label="Play"><i class="ic pl"></i></button><span class="cap d">${fd(e.date)}</span></div><blockquote class="pq rv" id="pq" hidden></blockquote><p class="cap snl rv">[show notes]</p><p class="epn ld rv" id="epn" data-s="${e.slug}">&nbsp;</p><ul class="tags cap">${(e.tags||[]).map(t=>TC[tsl(t)]>1?`<li><a class="u" data-link href="/podcast/tag/${tsl(t)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('')}</ul><div class="links cap"><a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Spotify &rarr;&#xFE0E;</a><a class="u" href="${APPLE}" target="_blank" rel="noopener">Apple<span class="dsk"> Podcasts</span> &rarr;&#xFE0E;</a><a class="u" href="${PATREON}" target="_blank" rel="noopener">Patreon &rarr;&#xFE0E;</a></div></article>`},
+tag:s=>{const t=tagName(s);return `<div class="wrap"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><h2 class="ept">${esc(t)}</h2><ul class="list">${D.episodes.map((e,i)=>(e.tags||[]).some(x=>tsl(x)===s)?epLi(e,i):'').join('')}</ul></div>`},
+music:()=>`<h1 class="tw-page-head">(music)</h1>`+mxApp(),
 shopGrid:()=>`<div id="shopgrid" class="grid"><p class="cap note" style="grid-column:1/-1">[loading]</p></div>`,
-shop:()=>shopLocked()?`<section class="soon"><svg class="sarch" viewBox="0 0 400 150" aria-label="Coming soon"><defs><path id="sa" d="M50,140 A150,120 0 0,1 350,140"/></defs><text fill="currentColor" font-size="24" font-weight="500" letter-spacing="9" text-anchor="middle"><textPath href="#sa" startOffset="50%">COMING SOON</textPath></text></svg><img class="slamb" src="/img/lamb-spiked-red.png" alt="Spiked lamb figure, SUSA"><p class="cap" style="opacity:.8;margin-top:22px">[merch is in the oven]</p><form id="gate" class="cap" autocomplete="off"><input id="gpw" type="password" aria-label="Password" placeholder="password"><button type="submit" aria-label="Enter">&rarr;&#xFE0E;</button></form><p id="gmsg" class="cap" aria-live="polite"></p></section>`:head('shop','lamb-spiked-red.png')+V.shopGrid(),
-nf:()=>`<section class="nf"><img src="/img/${PETS[petI]}-cream.png" alt="${PETN[PETS[petI]]} figure, SUSA"><h1 class="word">lost</h1><p class="cap">[this page isn't here]</p><p class="cap"><a class="u" data-link href="/">back home &rarr;&#xFE0E;</a></p></section>`,
-about:()=>`<section class="about"><div class="flip" id="flip" aria-hidden="true"></div><div class="bio"><h1 class="word" style="font-size:clamp(64px,9vw,140px)">about</h1><p class="biot">Malik Saaka is a writer, podcast host and music producer based in Los Angeles, working where culture, sound and business meet.</p>
+shop:()=>shopLocked()?`<h1 class="tw-page-head">(shop)</h1><section class="soon"><svg class="sarch" viewBox="0 0 400 150" aria-label="Coming soon"><defs><path id="sa" d="M50,140 A150,120 0 0,1 350,140"/></defs><text fill="currentColor" font-size="24" font-weight="500" letter-spacing="9" text-anchor="middle"><textPath href="#sa" startOffset="50%">COMING SOON</textPath></text></svg><p class="cap" style="opacity:.8;margin-top:22px">[merch is in the oven]</p><form id="gate" class="cap" autocomplete="off"><input id="gpw" type="password" aria-label="Password" placeholder="password"><button type="submit" aria-label="Enter">&rarr;&#xFE0E;</button></form><p id="gmsg" class="cap" aria-live="polite"></p></section>`:`<section class="head hmin"><h1 class="word">(shop)</h1></section>`+V.shopGrid(),
+nf:()=>`<section class="nf"><h1 class="word">(lost)</h1><p class="cap">[this page isn't here]</p><p class="cap"><a class="u" data-link href="/">back home &rarr;&#xFE0E;</a></p></section>`,
+about:()=>`<section class="about"><div class="flip" id="flip" aria-hidden="true"></div><div class="bio"><h1 class="word">(about)</h1><p class="biot">Malik Saaka is a writer, podcast host and music producer based in Los Angeles, working where culture, sound and business meet.</p>
 <p class="biot">Formerly known as the DJ and producer SXYLK, he created and hosts SUSA (Subtle Urban Sex Appeal), a podcast and Substack that treats desire, identity and pop culture with the rigor of philosophy. His essays dissect the hidden logic of culture, sexuality, race, astrology and tech, naming what most people feel but never say out loud.</p>
 <p class="biot">He has collaborated with <b>Mugler</b>, <b>Boiler Room</b>, <b>Design Miami</b>, <b>Red Bull Music</b>, <b>iHeartRadio</b>, <b>Essence</b> and <b>Basic.Space</b>. His music has been featured in <b>The FADER</b> and <b>Pitchfork</b>, and his advocacy work has been covered by <b>The New York Times</b>, <b>Bloomberg</b>, <b>NBC News</b>, <b>Quartz</b>, <b>TheBody</b>, <b>Out</b>, <b>PAPER</b>, <b>them.</b>, <b>PinkNews</b>, <b>Time Out New York</b>, <b>Eater NY</b> and <b>FOX 5 New York</b>.</p>
 <p class="biot">Contact: <a href="mailto:subtleurbansexappeal@gmail.com">subtleurbansexappeal@gmail.com</a></p></div></section>`};
@@ -641,7 +1100,6 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-add]');if(
  const r=e.target.closest('[data-rm]');if(r)cartRemove(r.dataset.rm);if(e.target.closest('#cartbtn'))$('#cart').classList.add('open');if(e.target.closest('#cartx'))$('#cart').classList.remove('open')});
 const PETN={'lamb-bow':'Lamb with a bow','satyr':'Satyr','lamb-spiked':'Spiked lamb','ballgag':'Ball gag','bear':'Bear','poodle':'Poodle','cow':'Cow','pig':'Pig','fluffcat':'Fluffy cat','cat':'Cat','bunny':'Bunny'};
 const PETS=['lamb-bow','satyr','lamb-spiked','ballgag','bear','poodle','cow','pig','fluffcat','cat','bunny'];let petI=Math.floor(Math.random()*PETS.length);
-document.getElementById('mark').addEventListener('click',()=>{petI=(petI+1)%PETS.length;const p=document.getElementById('pet');if(p){p.classList.remove('pop');void p.offsetWidth;p.src='/img/'+PETS[petI]+'-cream.png';p.alt=PETN[PETS[petI]]+' figure, SUSA';p.classList.add('pop')}});
 // About photo flipper
 let flipT=null;
 function flipStart(){clearTimeout(flipT);const el=document.getElementById('flip');if(!el)return;
@@ -676,7 +1134,7 @@ function route(){const dir=navDir;navDir=0;let r=(HASH?location.hash.slice(1):lo
 function render(r,dir){const app=$('#app');const sub=r==='nf'?null:r.match(/^podcast\/(tag\/)?(.+)$/);CUR=sub?'podcast':r;
  document.body.dataset.r=CUR;CURR=r;app.innerHTML=sub?(sub[1]?V.tag(sub[2]):sub[2]==='archive'?V.archive():V.ep(sub[2])):V[r]();if(sub&&!sub[1]&&sub[2]!=='archive'){if(NOTES)fillNote();else notesLoad().then(()=>{if(CURR===r){fillNote();setMeta(r)}})}app.className=dir?(dir>0?'in-l':'in-r'):'';$('#sl').innerHTML='&larr;&#xFE0E; '+nb(-1);$('#sr').innerHTML=nb(1)+' &rarr;&#xFE0E;';scroll5();
  document.querySelectorAll('#nav a[data-link]').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='/'+CUR));
- $('#hd').classList.remove('open');document.documentElement.classList.remove('mopen');$('#tog').setAttribute('aria-expanded','false');$('#tog .lbl').textContent='Menu';document.querySelectorAll('#nav a').forEach(x=>x.tabIndex=-1);scrollTo(0,0);if(typeof ui==='function')ui();if(document.getElementById('shopgrid'))shopLoad();setMeta(r);flipStart();gcCount();if(hv)hv.classList.remove('on');reveal();mxMount();ampInit()}
+ $('#hd').classList.remove('open');document.documentElement.classList.remove('mopen');$('#tog').setAttribute('aria-expanded','false');$('#tog .lbl').textContent='Menu';document.querySelectorAll('#nav a').forEach(x=>x.tabIndex=-1);scrollTo(0,0);if(typeof ui==='function')ui();if(document.getElementById('shopgrid'))shopLoad();setMeta(r);flipStart();gcCount();reveal();mxMount();ampInit();if(window.TidalWorld){if(document.getElementById('twStage'))TidalWorld.mount();else TidalWorld.unmount()}}
 // ===== v2: SUSA player (Winamp-style) with Web Audio EQ =====
 const SKINS=[{id:'chrome',name:'Chrome',fig:'lamb-bow-black',sw:'#d9dde1'},{id:'cherry',name:'Cherry',fig:'pig-cream',sw:'#AD100F'},{id:'ice',name:'Ice',fig:'poodle-white',sw:'#7fb6d9'},{id:'moss',name:'Moss',fig:'cow-cream',sw:'#2E6118'},{id:'noir',name:'Noir',fig:'satyr-gold',sw:'#111'}];
 const EQF=[60,170,310,600,1000,3000,6000,12000,14000,16000],EQL=['60','170','310','600','1K','3K','6K','12K','14K','16K'];
@@ -696,19 +1154,19 @@ function ampTabs(){const ys=[...new Set(D.episodes.map(e=>e.date.slice(0,4)))];r
 function ampRows(tab){const L=D.episodes.map((e,i)=>[e,i]);const r=tab==='latest'?L.slice(0,10):L.filter(([e])=>e.date.slice(0,4)===tab);
  return r.map(([e,i])=>`<li data-i="${i}"${P.key==='ep:'+e.mp3?' class="cur"':''}><span class="n">${String(D.episodes.length-i).padStart(3,'0')}</span>${e.thumb?`<img class="pdth" src="${e.thumb}" alt="${esc(clean(e.title))}" width="40" height="40" loading="lazy" decoding="async">`:'<span class="pdth"></span>'}<button class="pt" data-am-ep="${i}" title="${esc(e.title)}">${esc(e.title)}</button><span class="d">${fd(e.date)}</span><a data-link href="/podcast/${e.slug}">notes</a></li>`).join('')}
 function ampHTML(){if(!D.episodes.length)return'';const sk=localStorage.getItem('susa-skin')||'chrome',S=SKINS.find(s=>s.id===sk)||SKINS[0],T=ampTabs(),N=D.episodes.length;
- const fig=`<img class="pdfig" src="/img/${S.fig}.png" alt="" loading="lazy" decoding="async">`;
- const car=D.episodes.slice(0,10).map((e,i)=>`<button class="cv pdc" data-am-ep="${i}" aria-label="Play episode ${N-i}, ${esc(clean(e.title))}"><span class="im pdt">${e.art?`<img class="pdcov" src="${e.art}" alt="${esc(clean(e.title))}" width="200" height="200" loading="lazy" decoding="async">`:''}<span class="pdn">${String(N-i).padStart(3,'0')}</span><span class="pdbadge">${fig}</span></span><b>${esc(clean(e.title))}</b><small class="cap">${fd(e.date)}</small></button>`).join('');
+ const fig='';
+ const car=D.episodes.slice(0,10).map((e,i)=>`<button class="cv pdc" data-am-ep="${i}" aria-label="Play episode ${N-i}, ${esc(clean(e.title))}"><span class="im pdt">${e.art?`<img class="pdcov" src="${e.art}" alt="${esc(clean(e.title))}" width="200" height="200" loading="lazy" decoding="async">`:''}<span class="pdn">${String(N-i).padStart(3,'0')}</span></span><b>${esc(clean(e.title))}</b><small class="cap">${fd(e.date)}</small></button>`).join('');
  return `<section class="mxs pds"><div class="amp mxp pdp" id="amp" data-skin="${S.id}" role="region" aria-label="SUSA podcast player"><div class="mxb">
 <nav class="rail" aria-label="Podcast sections"><p class="lg">podcast</p><p class="by cap">subtle urban sex appeal</p><div role="tablist" aria-label="Episodes by year" class="pdtabs">${T.map(([k,l],j)=>`<button role="tab" data-tab="${k}" aria-selected="${j===0}">${l}</button>`).join('')}</div>
-<div class="pdsk"><p class="cap">Theme</p><div class="amp-skins" role="group" aria-label="Player theme and character">${SKINS.map(s=>`<button data-skin="${s.id}" aria-pressed="${s.id===S.id}" aria-label="${s.name} theme" title="${s.name}" style="--sw:${s.sw}"><img src="/img/${s.fig}.png" alt="" width="24" height="24" decoding="async"></button>`).join('')}</div></div>
+<div class="pdsk"><p class="cap">Theme</p><div class="amp-skins" role="group" aria-label="Player theme">${SKINS.map(s=>`<button data-skin="${s.id}" aria-pressed="${s.id===S.id}" aria-label="${s.name} theme" title="${s.name}" style="--sw:${s.sw}"></button>`).join('')}</div></div>
 <div class="ext cap"><a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Spotify &rarr;&#xFE0E;</a><a class="u" href="${APPLE}" target="_blank" rel="noopener">Apple Podcasts &rarr;&#xFE0E;</a><a class="u" href="${PATREON}" target="_blank" rel="noopener">Patreon &rarr;&#xFE0E;</a></div></nav>
 <div class="mxm">
 <section><div class="sh"><h2>Latest episodes</h2><div class="arw"><button data-pdsc="-1" aria-label="Scroll left">&larr;&#xFE0E;</button><button data-pdsc="1" aria-label="Scroll right">&rarr;&#xFE0E;</button></div></div><div class="car" id="pdcar">${car}</div></section>
-<section><div class="sh"><h2>Episodes</h2><span class="cap" id="amcount">10 of ${N}</span></div><ul class="pdl" id="amlist">${ampRows('latest')}</ul><p class="pdarch cap"><a class="u" data-link href="/podcast/archive">Full archive &rarr;&#xFE0E;</a></p></section>
+<section><div class="sh"><h2>Episodes</h2></div><ul class="pdl" id="amlist">${ampRows('latest')}</ul><p class="pdarch cap"><a class="u" data-link href="/podcast/archive">Full archive &rarr;&#xFE0E;</a></p></section>
 <section class="amp-eq" id="ameq" hidden><div class="sh"><h2>Equalizer</h2><div class="amp-eqh"><button class="pill" id="amon" aria-pressed="${EQS.on}">On</button><select id="ampre" aria-label="EQ preset">${Object.keys(EQP).map(k=>`<option value="${k}"${EQS.p===k?' selected':''}>${EQN[k]}</option>`).join('')}<option value="custom"${EQS.p==='custom'?' selected':''}>Custom</option></select><button class="pill" id="amrst">Reset</button></div></div>
 <div class="amp-bands"><label class="amp-band"><input type="range" min="-12" max="12" step="1" value="${EQS.pre}" data-pre aria-label="Preamp">Pre</label>${EQF.map((f,i)=>`<label class="amp-band"><input type="range" min="-12" max="12" step="1" value="${EQS.b[i]}" data-band="${i}" aria-label="${EQL[i]} hertz">${EQL[i]}</label>`).join('')}</div></section>
 </div></div>
-<div class="pdnp"><div class="na"><span class="pdt sm"><img id="amart" class="pdcov" src="${(D.episodes[0]||{}).thumb||''}" alt="" width="46" height="46" decoding="async"><span class="pdbadge"><img id="amfig" src="/img/${S.fig}.png" alt=""></span></span><div class="nt"><b class="amp-mq"><span id="ammq">Pick an episode</span></b><small id="amst">Stopped</small></div></div>
+<div class="pdnp"><div class="na"><span class="pdt sm"><img id="amart" class="pdcov" src="${(D.episodes[0]||{}).thumb||''}" alt="" width="46" height="46" decoding="async"></span><div class="nt"><b class="amp-mq"><span id="ammq">Pick an episode</span></b><small id="amst">Stopped</small></div></div>
 <div class="nc">${amB('prev','Previous episode')}${amB('play','Play','big')}${amB('pause','Pause')}${amB('next','Next episode')}</div>
 <div class="pdsk2"><span id="amt" class="pdtm">0:00</span><div class="amp-seek"><input type="range" id="amseek" min="0" max="1000" value="0" aria-label="Seek"></div><canvas class="amp-viz" id="amviz" width="120" height="40" aria-hidden="true"></canvas><label class="amp-vol"><span class="vh">Volume</span><input type="range" id="amvol" min="0" max="100" value="${Math.round(au.volume*100)}" aria-label="Volume"></label><button class="pill" id="ameqb" aria-pressed="false" aria-controls="ameq">EQ</button></div></div>
 </div></section>`}
@@ -731,7 +1189,7 @@ function ampInit(){const a=document.getElementById('amp');if(!a||ampBound===a)re
   if(k==='prev')playEp(Math.min(D.episodes.length-1,(i<0?0:i+1)));if(k==='next')playEp(Math.max(0,i-1));
   const p=ev.target.closest('[data-am-ep]');if(p)playEp(+p.dataset.amEp);
   const sc=ev.target.closest('[data-pdsc]');if(sc){const c=$('#pdcar');c.scrollBy({left:+sc.dataset.pdsc*c.clientWidth*.8,behavior:RM()?'auto':'smooth'})}
-  const s=ev.target.closest('[data-skin]');if(s){const S=SKINS.find(x=>x.id===s.dataset.skin);a.dataset.skin=S.id;$('#amfig').src='/img/'+S.fig+'.png';localStorage.setItem('susa-skin',S.id);a.querySelectorAll('.pdfig').forEach(x=>x.src='/img/'+S.fig+'.png');a.querySelectorAll('.amp-skins button').forEach(x=>x.setAttribute('aria-pressed',x===s))}
+  const s=ev.target.closest('[data-skin]');if(s){const S=SKINS.find(x=>x.id===s.dataset.skin);a.dataset.skin=S.id;localStorage.setItem('susa-skin',S.id);a.querySelectorAll('.amp-skins button').forEach(x=>x.setAttribute('aria-pressed',x===s))}
   const t=ev.target.closest('[data-tab]');if(t){a.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));const L=$('#amlist');L.innerHTML=ampRows(t.dataset.tab);L.scrollTop=0;$('#amcount').textContent=`${L.children.length} of ${D.episodes.length}`;ampUI()}
   if(ev.target.closest('#ameqb,#amplb')){const x=ev.target.closest('#ameqb,#amplb'),on=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on}
   if(ev.target.closest('#amon')){EQS.on=!EQS.on;$('#amon').setAttribute('aria-pressed',EQS.on);axInit();eqApply();eqSave()}
@@ -793,13 +1251,6 @@ if(D.episodes.length){load(D.episodes[Math.floor(Math.random()*Math.min(3,D.epis
  au.play().catch(()=>{const u=ev=>{['click','touchend','keydown'].forEach(t=>removeEventListener(t,u,true));if(ev.target.closest&&ev.target.closest('#pp,[data-ep],[data-tr]'))return;if(P.kind==='mp3')au.play().catch(()=>{})};['click','touchend','keydown'].forEach(t=>addEventListener(t,u,true))})}
 else{$('#pt').innerHTML=`<a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Listen on Spotify &rarr;&#xFE0E;</a>`;$('#pp').style.display='none'}
 
-// desktop row hover: the episode's single figure as a small still near the cursor (lazy, image only)
-const HOV=matchMedia('(hover:hover) and (pointer:fine)');let hv=null;
-const figOf=i=>PETS[(D.episodes.length-i)%PETS.length];
-document.addEventListener('mouseover',e=>{if(!HOV.matches)return;const b=e.target.closest('.list li');const k=b&&b.querySelector('[data-ep]');
- if(!k){if(hv)hv.classList.remove('on');return}if(!hv){hv=document.createElement('img');hv.id='hv';hv.alt='';hv.decoding='async';document.body.appendChild(hv)}
- const f='/img/'+figOf(+k.dataset.ep)+'-cream.png';if(!hv.src.endsWith(f))hv.src=f;hv.classList.add('on')});
-document.addEventListener('mousemove',e=>{if(hv&&hv.classList.contains('on'))hv.style.transform=`translate(${e.clientX+24}px,${e.clientY-48}px)`},{passive:true});
 // scroll reveal
 const IO='IntersectionObserver'in window&&!RM()?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');IO.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
 function reveal(){document.querySelectorAll('#app .wrap>*,#app .epg>*,#app .bio>*,#app .rv').forEach(el=>{if(!IO){el.classList.add('in');return}el.classList.add('rv');IO.observe(el)})}
@@ -814,7 +1265,7 @@ function mxApp(){const T=D.tracks,yr=t=>t.date.slice(0,4);
  const arw=id=>`<div class="arw"><button data-sc="${id}" data-d="-1" aria-label="Scroll left">&larr;&#xFE0E;</button><button data-sc="${id}" data-d="1" aria-label="Scroll right">&rarr;&#xFE0E;</button></div>`;
  const S=[['latest','Latest',T.length],['tracks','All tracks',T.length],['mixes','Mixes',lp||D.mixes.length]].filter(x=>x[2]);
  return `<section class="mxs"><div class="mxp" role="region" aria-label="SUSA music player"><div class="mxb"><nav class="rail" aria-label="Music sections"><p class="lg">music</p><p class="by cap">malik saaka (fka sxylk)</p>${S.map(([k,n])=>`<button data-go="${k}">${n}</button>`).join('')}<div class="ext cap"><a class="u" href="https://soundcloud.com/sxylks" target="_blank" rel="noopener">SoundCloud &rarr;&#xFE0E;</a><a class="u" href="https://www.mixcloud.com/invisibles/" target="_blank" rel="noopener">Mixcloud &rarr;&#xFE0E;</a></div></nav><div class="mxm" id="mxm">`
- +(T.length?`<section id="mx-latest"><div class="sh"><h2>Latest releases</h2>${arw('car1')}</div><div class="car" id="car1">${car}</div></section><section id="mx-tracks"><div class="sh"><h2>All tracks</h2><span class="cap">${T.length} tracks / newest first</span></div><ul class="tl" id="tl">${rows}</ul>${T.length>20?`<button class="more cap" id="more">Show all ${T.length}</button>`:''}</section>`:'')
+ +(T.length?`<section id="mx-latest"><div class="sh"><h2>Latest releases</h2>${arw('car1')}</div><div class="car" id="car1">${car}</div></section><section id="mx-tracks"><div class="sh"><h2>All tracks</h2><span class="cap">newest first</span></div><ul class="tl" id="tl">${rows}</ul>${T.length>20?`<button class="more cap" id="more">Show all ${T.length}</button>`:''}</section>`:'')
  +(lp||D.mixes.length?`<section id="mx-mixes"><div class="sh"><h2>Mixes</h2>${lp?arw('car2'):''}</div>${lp?`<div class="car" id="car2">${lp}</div>`:''}${D.mixes.length?`<div class="mxsub"><span class="cap">on mixcloud</span><span class="cap">${D.mixes.length} mixes</span></div><ul class="mxl">${mx}</ul>`:''}</section>`:'')
  +`</div></div><div id="mxnp"></div></div></section>`}
 const np=document.createElement('div');np.id='np';np.setAttribute('aria-label','Now playing');
@@ -870,4 +1321,4 @@ document.addEventListener('keydown',function(e){if(!hd.classList.contains('open'
 nav.addEventListener('click',function(e){if(e.target.closest('a'))setTimeout(function(){if(hd.classList.contains('open'))set(false)},10)});
 window.susaMenu=set;
 })();
-</script><script type="module" src="/prism.js"></script></body></html>
+</script></body></html>
