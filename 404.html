@@ -362,7 +362,7 @@ body[data-r=music] ::selection{background:#4A3720;color:#F7EEDC}
 .ip3d{position:absolute;inset:-40px -60px;width:calc(100% + 120px);height:calc(100% + 80px);display:block;touch-action:pan-y;cursor:grab;outline:none;z-index:2}.ip3d:active{cursor:grabbing}.ip3d:focus-visible{outline:none}.ipsc.has3d>.ip{visibility:hidden}
 
 /* ===== music app panel (mockup v2) ===== */
-body[data-r=music] #player{display:none}
+body[data-r=music] #player,body:has(#amp) #player{display:none}
 body[data-r=music] #app{overflow:visible;overflow-x:clip;padding-bottom:0}
 .mxs{position:relative;z-index:3;display:flex;justify-content:center;padding:104px 24px 32px}
 .mxp{--ink:#4A3720;position:relative;display:flex;flex-direction:column;width:min(1100px,calc(100vw - 180px));height:min(720px,calc(100vh - 136px));min-height:520px;border-radius:26px;overflow:hidden;color:var(--ink);background:rgba(255,253,249,.72);-webkit-backdrop-filter:blur(26px) saturate(1.3);backdrop-filter:blur(26px) saturate(1.3);border:1px solid rgba(255,255,255,.75);box-shadow:0 50px 100px -40px rgba(74,55,32,.55),0 18px 40px -24px rgba(74,55,32,.35),inset 0 0 0 1px rgba(74,55,32,.06)}
@@ -749,6 +749,73 @@ a.tw-lab.r:focus-visible{outline:2px solid #AD100F;outline-offset:4px}
 
 /* ===== v5: hide SUSA wordmark on the homepage only ===== */
 body[data-r=home] header .l{visibility:hidden!important;pointer-events:none!important}
+
+/* ===== player rework (Dec 20): theme buttons removed, compact mobile players ===== */
+.pdsk,.amp-skins{display:none!important}
+.amdur{display:none;text-align:right}
+@media(max-width:760px){
+ body:has(#amp) #app{overflow:visible;overflow-x:clip}
+ /* podcast: year tabs identical to the music tab row */
+ .pds .pdp .rail{flex-direction:row!important;align-items:center;gap:2px;padding:6px 10px!important;position:static!important}
+ .pds .pdp .rail .lg,.pds .pdp .rail .by,.pds .pdp .rail .ext{display:none!important}
+ .pds .pdtabs{flex-direction:row;gap:2px;padding:0;max-height:none;overflow-x:auto}
+ .pds .pdtabs button{min-height:40px;padding:7px 12px!important;font-size:13px;white-space:nowrap;display:inline-flex;align-items:center;border-radius:10px}
+ .pds .pdtabs button[aria-selected=true]{background:rgba(0,0,0,.06)!important}
+ /* podcast: natural order, tabs, latest episodes, episodes list, docked player bar */
+ .pdp{display:flex;flex-direction:column;overflow:visible!important}
+ .pdp .mxm{padding:0 14px 20px;overflow:visible}
+ .pdp .mxm .sh{margin:16px 0 10px}
+ .pdp .mxm h2{font-size:17px}
+ .pdp .pdc,.pdp .pdc .im{width:124px!important;max-width:124px!important;flex-basis:124px!important}
+ .pdp .pdc .im{height:124px!important;border-radius:12px}
+ .pdp .car{gap:12px;padding-bottom:6px}
+ .pdp .pdn{font-size:26px;left:10px;top:8px}
+ .pdp .pdc b{font-size:13px;margin-top:8px}
+ .pdp .pdl li{grid-template-columns:30px 40px minmax(0,1fr) auto;gap:12px;padding:7px 8px;border-radius:14px}
+ .pdp .pdarch{margin-bottom:8px}
+ /* podcast: docked bottom player bar, identical to the music #np bar */
+ .pdnp{position:sticky!important;bottom:env(safe-area-inset-bottom,0px)!important;z-index:6;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 10px;padding:8px 12px 6px 10px!important;border-radius:0 0 18px 18px;background:rgba(255,255,255,.9)!important;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border-top:1px solid rgba(0,0,0,.09)!important}
+ .pdnp .na{display:flex;align-items:center;gap:12px;min-width:0}
+ .pdnp .pdt.sm{width:44px;height:44px;border-radius:10px}
+ .pdnp .nt b{font-size:14px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+ .pdnp .nt small{font-size:11px;display:block}
+ .pdnp .nc{display:flex;align-items:center;gap:6px}
+ .pdnp .tb{width:44px;height:44px}
+ .pdnp .tb[data-am=pause]{display:none!important}
+ .pdnp .tb.big{width:48px;height:48px;background:#000!important;color:#fff!important}
+ .pdnp .tb.big svg{width:14px;height:14px}
+ .pdnp .tb svg{width:13px;height:13px}
+ .pdnp .pdsk2{grid-column:1/-1;display:flex;align-items:center;gap:8px;padding:0 2px;font-size:11px;font-variant-numeric:tabular-nums}
+ .pdnp .pdsk2 .pdtm{font-size:11px;min-width:0}
+ .pdnp .amdur{display:inline;order:3;text-align:right}
+ .pdnp .amp-seek{order:2;flex:1;min-width:0;margin:0;padding:0}
+ .pdnp .amp-viz,.pdnp .amp-vol,.pdnp #ameqb{display:none!important}
+ .pdnp #amseek{display:block;width:100%;height:36px;margin:0;cursor:pointer;-webkit-appearance:none;appearance:none;border-radius:3px;background-color:transparent!important;background-image:linear-gradient(#000,#000),linear-gradient(rgba(0,0,0,.16),rgba(0,0,0,.16))!important;background-position:center!important;background-size:var(--p,0%) 3px,100% 3px!important;background-repeat:no-repeat!important}
+ .pdnp #amseek::-webkit-slider-runnable-track{height:3px;background:transparent;box-shadow:none}
+ .pdnp #amseek::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:#000!important;box-shadow:0 0 0 2px #fff!important}
+ .pdnp #amseek::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#000!important;border:2px solid #fff!important}
+ /* music: compact rail and smaller previews */
+ .mxs:not(.pds) .rail{padding:6px 10px}
+ .mxs:not(.pds) .rail button{min-height:40px;display:inline-flex;align-items:center}
+ .mxs:not(.pds) .mxm{padding:0 14px 20px}
+ .mxs:not(.pds) .sh{margin:16px 0 10px}
+ .mxs:not(.pds) .mxm h2{font-size:17px}
+ .mxs:not(.pds) .cv{flex-basis:124px}
+ .mxs:not(.pds) .cv .im{width:124px;height:124px;border-radius:12px}
+ .mxs:not(.pds) .cv b{font-size:13px;margin-top:8px}
+ .mxs:not(.pds) .car{gap:12px;padding-bottom:6px}
+ .mxs:not(.pds) .sv{flex-basis:110px;margin-right:26px}
+ .mxs:not(.pds) .sv .pk{width:110px;height:110px}
+ .mxs:not(.pds) .sv .vy{width:102px;height:102px;transform:translateX(16px)}
+ .mxs:not(.pds) .sv b{max-width:110px}
+ /* music: now-playing bar with 44px controls and a taller seek target */
+ #np{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;padding:8px 12px 6px 10px}
+ #np img{width:44px;height:44px}
+ #np .nc button{width:44px;height:44px}
+ #np .nc .pp{width:48px;height:48px}
+ #np .ns{padding:0 2px}
+ #np input[type=range]{height:36px;background-position:center!important;background-color:transparent!important;background-image:linear-gradient(#000,#000),linear-gradient(rgba(0,0,0,.16),rgba(0,0,0,.16))!important;background-size:var(--p,0%) 3px,100% 3px!important;background-repeat:no-repeat!important}
+}
 </style></head><body data-r="home">
 <header id="hd"><div class="pb8" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="l"><a href="/" data-link aria-label="Home"><span id="mk"><span id="mks"><svg id="mark" viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text fill="currentColor" font-size="10.5" font-weight="500" letter-spacing="3.2"><textPath href="#c">SUBTLE URBAN SEX APPEAL ·</textPath></text></svg></span></span></a><span class="cap tag">[the greatest show on earth]</span></div>
 <button id="tog" class="cap" type="button" aria-expanded="false" aria-controls="nav"><span class="lbl">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
@@ -1153,12 +1220,12 @@ const amB=(k,l,c='')=>`<button class="tb ${c}" data-am="${k}" aria-label="${l}">
 function ampTabs(){const ys=[...new Set(D.episodes.map(e=>e.date.slice(0,4)))];return [['latest','Latest'],...ys.map(y=>[y,y])]}
 function ampRows(tab){const L=D.episodes.map((e,i)=>[e,i]);const r=tab==='latest'?L.slice(0,10):L.filter(([e])=>e.date.slice(0,4)===tab);
  return r.map(([e,i])=>`<li data-i="${i}"${P.key==='ep:'+e.mp3?' class="cur"':''}><span class="n">${String(D.episodes.length-i).padStart(3,'0')}</span>${e.thumb?`<img class="pdth" src="${e.thumb}" alt="${esc(clean(e.title))}" width="40" height="40" loading="lazy" decoding="async">`:'<span class="pdth"></span>'}<button class="pt" data-am-ep="${i}" title="${esc(e.title)}">${esc(e.title)}</button><span class="d">${fd(e.date)}</span><a data-link href="/podcast/${e.slug}">notes</a></li>`).join('')}
-function ampHTML(){if(!D.episodes.length)return'';const sk=localStorage.getItem('susa-skin')||'chrome',S=SKINS.find(s=>s.id===sk)||SKINS[0],T=ampTabs(),N=D.episodes.length;
+function ampHTML(){if(!D.episodes.length)return'';const S=SKINS[0],T=ampTabs(),N=D.episodes.length;
  const fig='';
  const car=D.episodes.slice(0,10).map((e,i)=>`<button class="cv pdc" data-am-ep="${i}" aria-label="Play episode ${N-i}, ${esc(clean(e.title))}"><span class="im pdt">${e.art?`<img class="pdcov" src="${e.art}" alt="${esc(clean(e.title))}" width="200" height="200" loading="lazy" decoding="async">`:''}<span class="pdn">${String(N-i).padStart(3,'0')}</span></span><b>${esc(clean(e.title))}</b><small class="cap">${fd(e.date)}</small></button>`).join('');
  return `<section class="mxs pds"><div class="amp mxp pdp" id="amp" data-skin="${S.id}" role="region" aria-label="SUSA podcast player"><div class="mxb">
 <nav class="rail" aria-label="Podcast sections"><p class="lg">podcast</p><p class="by cap">subtle urban sex appeal</p><div role="tablist" aria-label="Episodes by year" class="pdtabs">${T.map(([k,l],j)=>`<button role="tab" data-tab="${k}" aria-selected="${j===0}">${l}</button>`).join('')}</div>
-<div class="pdsk"><p class="cap">Theme</p><div class="amp-skins" role="group" aria-label="Player theme">${SKINS.map(s=>`<button data-skin="${s.id}" aria-pressed="${s.id===S.id}" aria-label="${s.name} theme" title="${s.name}" style="--sw:${s.sw}"></button>`).join('')}</div></div>
+
 <div class="ext cap"><a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Spotify &rarr;&#xFE0E;</a><a class="u" href="${APPLE}" target="_blank" rel="noopener">Apple Podcasts &rarr;&#xFE0E;</a><a class="u" href="${PATREON}" target="_blank" rel="noopener">Patreon &rarr;&#xFE0E;</a></div></nav>
 <div class="mxm">
 <section><div class="sh"><h2>Latest episodes</h2><div class="arw"><button data-pdsc="-1" aria-label="Scroll left">&larr;&#xFE0E;</button><button data-pdsc="1" aria-label="Scroll right">&rarr;&#xFE0E;</button></div></div><div class="car" id="pdcar">${car}</div></section>
@@ -1168,13 +1235,13 @@ function ampHTML(){if(!D.episodes.length)return'';const sk=localStorage.getItem(
 </div></div>
 <div class="pdnp"><div class="na"><span class="pdt sm"><img id="amart" class="pdcov" src="${(D.episodes[0]||{}).thumb||''}" alt="" width="46" height="46" decoding="async"></span><div class="nt"><b class="amp-mq"><span id="ammq">Pick an episode</span></b><small id="amst">Stopped</small></div></div>
 <div class="nc">${amB('prev','Previous episode')}${amB('play','Play','big')}${amB('pause','Pause')}${amB('next','Next episode')}</div>
-<div class="pdsk2"><span id="amt" class="pdtm">0:00</span><div class="amp-seek"><input type="range" id="amseek" min="0" max="1000" value="0" aria-label="Seek"></div><canvas class="amp-viz" id="amviz" width="120" height="40" aria-hidden="true"></canvas><label class="amp-vol"><span class="vh">Volume</span><input type="range" id="amvol" min="0" max="100" value="${Math.round(au.volume*100)}" aria-label="Volume"></label><button class="pill" id="ameqb" aria-pressed="false" aria-controls="ameq">EQ</button></div></div>
+<div class="pdsk2"><span id="amt" class="pdtm">0:00</span><span id="amdur" class="pdtm amdur">0:00</span><div class="amp-seek"><input type="range" id="amseek" min="0" max="1000" value="0" aria-label="Seek"></div><canvas class="amp-viz" id="amviz" width="120" height="40" aria-hidden="true"></canvas><label class="amp-vol"><span class="vh">Volume</span><input type="range" id="amvol" min="0" max="100" value="${Math.round(au.volume*100)}" aria-label="Volume"></label><button class="pill" id="ameqb" aria-pressed="false" aria-controls="ameq">EQ</button></div></div>
 </div></section>`}
 let ampRaf=0;
 function ampUI(){const a=document.getElementById('amp');if(!a)return;const cur=P.kind==='mp3'?D.episodes.findIndex(e=>'ep:'+e.mp3===P.key):-1,e=D.episodes[cur];
- $('#amt').textContent=mm(P.t);$('#amst').textContent=P.playing?'Playing':P.t>0?'Paused':'Stopped';a.classList.toggle('on',P.playing&&!RM());
+ $('#amt').textContent=mm(P.t);$('#amdur').textContent=mm(P.kind==='mp3'?P.d:0);$('#amst').textContent=P.playing?'Playing':P.t>0?'Paused':'Stopped';a.classList.toggle('on',P.playing&&!RM());const pb=a.querySelector('[data-am=play]');if(pb&&matchMedia('(max-width:760px)').matches){const pl=P.playing&&P.kind==='mp3';pb.setAttribute('aria-label',pl?'Pause':'Play');const sv=pb.querySelector('svg');if(sv&&pb.dataset.pl!==String(pl)){sv.innerHTML=pl?amIco.pause:amIco.play;pb.dataset.pl=String(pl)}}
  const s=$('#amseek');if(!s.matches(':active')){s.value=P.d?Math.round(P.t/P.d*1000):0}s.style.setProperty('--p',(s.value/10)+'%');
- const ar=$('#amart');if(ar&&e&&e.thumb&&ar.getAttribute('src')!==e.thumb){ar.src=e.thumb;ar.alt=clean(e.title)}const mq=$('#ammq'),tt=e?`${String(D.episodes.length-cur).padStart(3,'0')}. ${clean(e.title)}  /  ${fd(e.date)}  /  ${mm(P.d)}`:'';if(mq.textContent!==tt)mq.textContent=tt;
+ const ar=$('#amart');if(ar&&e&&e.thumb&&ar.getAttribute('src')!==e.thumb){ar.src=e.thumb;ar.alt=clean(e.title)}const mq=$('#ammq'),tt=e?(matchMedia('(max-width:760px)').matches?`${String(D.episodes.length-cur).padStart(3,'0')}. ${clean(e.title)}`:`${String(D.episodes.length-cur).padStart(3,'0')}. ${clean(e.title)}  /  ${fd(e.date)}  /  ${mm(P.d)}`):'';if(mq.textContent!==tt)mq.textContent=tt;
  document.querySelectorAll('#amlist li').forEach(li=>li.classList.toggle('cur',+li.dataset.i===cur));if(P.playing&&!ampRaf)ampDraw()}
 function ampDraw(){ampRaf=0;const c=document.getElementById('amviz');if(!c)return;const g=c.getContext('2d'),W=c.width,H=c.height,N=24,bw=W/N,col=getComputedStyle(c).color;g.clearRect(0,0,W,H);g.fillStyle=col;
  let v=null;if(AX&&P.playing&&P.kind==='mp3'){AX.an.getByteFrequencyData(AX.buf);v=AX.buf}
@@ -1184,13 +1251,12 @@ let ampBound=null;
 function ampInit(){const a=document.getElementById('amp');if(!a||ampBound===a)return;ampBound=a;const idx=()=>P.kind==='mp3'?D.episodes.findIndex(e=>'ep:'+e.mp3===P.key):-1;
  const playEp=i=>{axInit();const e=D.episodes[i];if(!e)return;if(P.key!=='ep:'+e.mp3)load(e);au.play().catch(()=>{})};
  a.addEventListener('click',ev=>{const b=ev.target.closest('[data-am]'),k=b&&b.dataset.am,i=idx();
-  if(k==='play'){axInit();if(P.kind!=='mp3')playEp(Math.max(0,i));else au.play().catch(()=>{})}
+  if(k==='play'){axInit();if(matchMedia('(max-width:760px)').matches&&P.kind==='mp3'&&P.playing&&i>=0)pauseCur();else if(P.kind!=='mp3')playEp(Math.max(0,i));else au.play().catch(()=>{})}
   if(k==='pause')pauseCur();if(k==='stop'){au.pause();au.currentTime=0;P.t=0;ui()}
   if(k==='prev')playEp(Math.min(D.episodes.length-1,(i<0?0:i+1)));if(k==='next')playEp(Math.max(0,i-1));
   const p=ev.target.closest('[data-am-ep]');if(p)playEp(+p.dataset.amEp);
   const sc=ev.target.closest('[data-pdsc]');if(sc){const c=$('#pdcar');c.scrollBy({left:+sc.dataset.pdsc*c.clientWidth*.8,behavior:RM()?'auto':'smooth'})}
-  const s=ev.target.closest('[data-skin]');if(s){const S=SKINS.find(x=>x.id===s.dataset.skin);a.dataset.skin=S.id;localStorage.setItem('susa-skin',S.id);a.querySelectorAll('.amp-skins button').forEach(x=>x.setAttribute('aria-pressed',x===s))}
-  const t=ev.target.closest('[data-tab]');if(t){a.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));const L=$('#amlist');L.innerHTML=ampRows(t.dataset.tab);L.scrollTop=0;$('#amcount').textContent=`${L.children.length} of ${D.episodes.length}`;ampUI()}
+  const t=ev.target.closest('[data-tab]');if(t){a.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===t));const L=$('#amlist');L.innerHTML=ampRows(t.dataset.tab);L.scrollTop=0;if($('#amcount'))$('#amcount').textContent=`${L.children.length} of ${D.episodes.length}`;ampUI()}
   if(ev.target.closest('#ameqb,#amplb')){const x=ev.target.closest('#ameqb,#amplb'),on=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on}
   if(ev.target.closest('#amon')){EQS.on=!EQS.on;$('#amon').setAttribute('aria-pressed',EQS.on);axInit();eqApply();eqSave()}
   if(ev.target.closest('#amrst')){EQS.pre=0;EQS.b=EQP.flat.slice();EQS.p='flat';syncEq()}});
