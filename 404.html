@@ -148,7 +148,7 @@ html{font-variant-emoji:text}.ic{display:inline-block;vertical-align:middle;font
 body[data-r=about] ::selection{background:#6E0F1A;color:#fff}
 body{transition:background .4s var(--ease),color .4s var(--ease);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 body::after{content:"";position:fixed;inset:-220px;z-index:40;pointer-events:none;opacity:.065;mix-blend-mode:normal;will-change:transform;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='0' intercept='1'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-body[data-r=about]::after,body[data-r=shop]::after{opacity:.05;mix-blend-mode:multiply}
+body[data-r=about]::after,body[data-r=shop]::after,body[data-r=guides]::after{opacity:.05;mix-blend-mode:multiply}
 .cap{letter-spacing:.2em}
 header{padding:var(--s3) var(--s4)}
 .head{padding:var(--s5) var(--s4) var(--s4);min-height:56vh}
@@ -567,6 +567,65 @@ body[data-r=about]{--mbg:#fff;--mfg:#6E0F1A;--ml1:rgba(110,15,26,.12);--ml2:rgba
 #hd.open{color:var(--mfg)}header .l{position:relative;z-index:42}#tog{flex-direction:row!important;font-size:11px!important;letter-spacing:.16em!important;text-transform:uppercase;line-height:1!important;white-space:nowrap}#tog>span{display:inline-block!important;margin:0!important}#tog .bars{display:inline-grid!important}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .head.hmin{min-height:0!important;padding:150px 40px 36px!important;justify-content:flex-end}@media(max-width:760px){.head.hmin{padding:112px 20px 24px!important}}
+/* ===== AI course guides shop (/guides). Monochrome. Markup comes from shop.js (sk-*). ===== */
+body[data-r=guides]{--ink:#0B0B0C;--mut:#5A5A60;--hair:rgba(11,11,12,.16);--hb:#F6F6F4;--mbg:#F6F6F4;--mfg:#0B0B0C;--ml1:rgba(11,11,12,.07);--ml2:rgba(11,11,12,.04);background:#F6F6F4;color:#0B0B0C}
+body[data-r=guides] .ga1{background:radial-gradient(circle,rgba(11,11,12,.07),transparent 62%)}
+body[data-r=guides] .ga2{background:radial-gradient(circle,rgba(11,11,12,.05),transparent 60%)}
+body[data-r=guides] .shopv{max-width:1280px;margin:0 auto;padding:30px 40px 96px;color:var(--ink)}
+.shopv a{color:inherit;text-decoration:none}
+.shopv .sk-label,.shopv .sk-kicker,.shopv .sk-facts,.shopv .sk-note,.shopv .sk-btn,.shopv .sk-state,.shopv .sk-back,.shopv .sk-cap,.shopv .sk-st,.shopv .sk-bar,.shopv .sk-no{font-family:var(--tw-mono);font-weight:400;font-size:12px;letter-spacing:.055em;text-transform:uppercase;line-height:1.5}
+.shopv .sk-intro{font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:clamp(18px,1.8vw,22px);letter-spacing:-.02em;line-height:1.3;margin:var(--s3) 0 var(--s4);color:var(--mut)}
+/* grid */
+.shopv .sk-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4) 20px}
+.shopv .sk-tile{display:block;outline:0}
+.shopv .sk-cv{display:block;aspect-ratio:8.5/11;background:#0A0A0B;overflow:hidden}
+.shopv .sk-cv img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.shopv .sk-tile:hover .sk-cv img{transform:scale(1.025)}
+.shopv .sk-tile:focus-visible .sk-cv{outline:2px solid var(--ink);outline-offset:3px}
+.shopv .sk-cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:12px;font-size:11px}
+.shopv .sk-nm{min-width:0;overflow-wrap:anywhere}
+.shopv .sk-pr{white-space:nowrap}
+.shopv .sk-st{display:block;margin-top:3px;font-size:10px;color:var(--mut)}
+.shopv .sk-tile:hover .sk-nm,.shopv .sk-tile:focus-visible .sk-nm{text-decoration:underline;text-underline-offset:3px}
+.shopv .sk-bar{display:flex;align-items:baseline;gap:14px;margin-top:var(--s4);padding:16px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair);font-size:11px}
+.shopv .sk-bar .sk-nm{flex:1}
+.shopv .sk-bar:hover,.shopv .sk-bar:focus-visible{background:rgba(11,11,12,.04)}
+.shopv .sk-bar:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.shopv .sk-go{transition:transform .3s var(--ease)}.shopv .sk-bar:hover .sk-go{transform:translateX(4px)}
+/* detail */
+.shopv .sk-back{display:inline-block;margin:var(--s2) 0 var(--s3);font-size:11px;border-bottom:1px solid transparent}
+.shopv .sk-back:hover,.shopv .sk-back:focus-visible{border-bottom-color:var(--ink);outline:0}
+.shopv .sk-feature{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:var(--s4);align-items:start;padding-top:var(--s3);border-top:1px solid var(--hair)}
+.shopv .sk-cover{margin:0;background:#0A0A0B;box-shadow:0 30px 60px -30px rgba(17,17,17,.45),0 2px 10px rgba(17,17,17,.12)}
+.shopv .sk-cover img{display:block;width:100%;height:auto}
+.shopv .sk-covers{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+.shopv .sk-kicker{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:0 0 18px}
+.shopv .sk-title{font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:clamp(34px,4.2vw,56px);letter-spacing:-.035em;line-height:1.02;margin:0 0 var(--s3);max-width:14ch}
+.shopv .sk-desc{font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:17px;line-height:1.6;letter-spacing:-.012em;max-width:52ch;margin:0 0 1em;text-wrap:pretty}
+.shopv .sk-price{font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.025em;line-height:1}
+.shopv .sk-buy{display:flex;align-items:center;gap:22px;margin-top:var(--s3)}
+.shopv .sk-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border:1px solid #0B0B0C;border-radius:999px;background:#0B0B0C;color:#FFFFFF;cursor:pointer;transition:background .3s var(--ease),color .3s var(--ease)}
+.shopv .sk-btn:hover,.shopv .sk-btn:focus-visible{background:#FFFFFF;color:#0B0B0C}
+.shopv .sk-btn:focus-visible{outline:2px solid #0B0B0C;outline-offset:3px}
+.shopv .sk-state{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid rgba(11,11,12,.3);border-radius:999px;color:var(--mut)}
+.shopv .sk-note{margin-top:12px;color:var(--mut)}.shopv .sk-note[hidden]{display:none}
+.shopv .sk-label{color:var(--mut);margin:0 0 14px}
+.shopv .sk-no{color:var(--mut)}
+.shopv .sk-facts{display:grid;grid-template-columns:1fr 1fr;max-width:520px;margin:var(--s4) 0 0;border-top:1px solid var(--hair)}
+.shopv .sk-facts div{padding:12px 0;border-bottom:1px solid var(--hair)}
+.shopv .sk-facts dt{color:var(--mut);font-size:11px}.shopv .sk-facts dd{margin:3px 0 0}
+.shopv .sk-look,.shopv .sk-contents{margin-top:var(--s5)}
+.shopv .sk-shots{display:grid;grid-template-columns:repeat(2,minmax(0,300px));gap:var(--s3)}
+.shopv .sk-shots figure{margin:0;background:#fff;box-shadow:0 24px 48px -28px rgba(17,17,17,.4),0 1px 6px rgba(17,17,17,.1)}
+.shopv .sk-shots img{display:block;width:100%;height:auto}
+.shopv .sk-contents ol{list-style:none;border-top:1px solid var(--hair);max-width:720px}
+.shopv .sk-contents li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--hair);font-family:'Instrument Sans',sans-serif;font-weight:500;font-size:18px;letter-spacing:-.015em;line-height:1.25}
+.shopv .sk-contents .sk-pg{font-family:var(--tw-mono);font-size:12px;letter-spacing:.055em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+@media(max-width:860px){
+ .shopv .sk-feature{grid-template-columns:1fr;gap:var(--s3)}.shopv .sk-cover{max-width:340px}.shopv .sk-covers{max-width:480px}
+}
+@media(max-width:760px){body[data-r=guides] .shopv{padding:12px var(--s2) 72px}.shopv .sk-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.shopv .sk-cap{flex-direction:column;gap:2px;font-size:10px;margin-top:8px}.shopv .sk-shots{grid-template-columns:1fr 1fr;gap:var(--s2)}.shopv .sk-look,.shopv .sk-contents{margin-top:var(--s4)}.shopv .sk-buy{flex-wrap:wrap}.shopv .sk-bar{font-size:10px;gap:10px}}
+@media(prefers-reduced-motion:reduce){.shopv .sk-cv img,.shopv .sk-btn,.shopv .sk-go{transition:none}.shopv .sk-tile:hover .sk-cv img,.shopv .sk-bar:hover .sk-go{transform:none}}
 </style>
 <style id="tidal-v2">
 /* ===== SUSA x Tidal Rewind v3: white gallery editorial + 3D globe + clean W&B players ===== */
@@ -831,7 +890,7 @@ body[data-r=home] header .l{visibility:hidden!important;pointer-events:none!impo
 </style></head><body data-r="home">
 <header id="hd"><div class="pb8" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="l"><a href="/" data-link aria-label="Home"><span id="mk"><span id="mks"><svg id="mark" viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text fill="currentColor" font-size="10.5" font-weight="500" letter-spacing="3.2"><textPath href="#c">SUBTLE URBAN SEX APPEAL ·</textPath></text></svg></span></span></a><span class="cap tag">[the greatest show on earth]</span></div>
 <button id="tog" class="cap" type="button" aria-expanded="false" aria-controls="nav"><span class="lbl">Menu</span><span class="bars" aria-hidden="true"><i></i><i></i></span></button>
-<nav id="nav"><a class="cap" data-link href="/writing">Writing</a><a class="cap" data-link href="/podcast">Podcast</a><a class="cap" data-link href="/music">Music</a><a class="cap" data-link href="/shop">Shop</a><a class="cap" href="https://www.patreon.com/SubtleUrbanSexAppeal" target="_blank" rel="noopener">Patreon</a><a class="cap" data-link href="/about">About</a><a class="cap" href="https://subtlesky.com">Astro</a><p class="mfoot" aria-hidden="true"><span>Subtle Urban Sex Appeal</span><span>Malik Saaka</span></p></nav></header>
+<nav id="nav"><a class="cap" data-link href="/writing">Writing</a><a class="cap" data-link href="/podcast">Podcast</a><a class="cap" data-link href="/music">Music</a><a class="cap" data-link href="/shop">Shop</a><a class="cap" data-link href="/guides">Guides</a><a class="cap" href="https://www.patreon.com/SubtleUrbanSexAppeal" target="_blank" rel="noopener">Patreon</a><a class="cap" data-link href="/about">About</a><a class="cap" href="https://subtlesky.com">Astro</a><p class="mfoot" aria-hidden="true"><span>Subtle Urban Sex Appeal</span><span>Malik Saaka</span></p></nav></header>
 <button class="side l cap" id="sl" type="button">&larr;&#xFE0E; about</button><button class="side r cap" id="sr" type="button">writing &rarr;&#xFE0E;</button>
 <main id="app"></main>
 
@@ -840,6 +899,8 @@ body[data-r=home] header .l{visibility:hidden!important;pointer-events:none!impo
 <div id="player"><button id="pp" aria-label="Play"><i class="ic pl"></i></button><span class="cap" style="opacity:.6">Now playing</span><span class="cap" id="pt"></span><span id="bar"><span id="fill"></span></span><span class="cap" id="tm"></span></div>
 <audio id="au" preload="metadata" crossorigin="anonymous"></audio>
 <script src="/config.js"></script>
+<script src="/shop-config.js"></script>
+<script src="/shop.js"></script>
 <script src="/data.js?v=20261022b"></script>
 <script id="tidal-v2-js">
 // SUSA cover-art 3D globe: faithful vanilla-JS recreation of Tidal Rewind's turning 3D sphere
@@ -1142,6 +1203,8 @@ archive:()=>{let y='',h='';D.episodes.forEach((e,i)=>{const yy=e.date.slice(0,4)
 ep:s=>{const i=D.episodes.findIndex(e=>e.slug===s),e=D.episodes[i];return `<article class="wrap epg"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><span class="epno" aria-hidden="true">${String(D.episodes.length-i).padStart(3,'0')}</span><span class="epbar" aria-hidden="true"><span id="epfill" data-key="ep:${e.mp3}"></span></span><h2 class="ept">${esc(e.title)}</h2><div class="epm"><button class="pb" data-ep="${i}" data-key="ep:${e.mp3}" aria-label="Play"><i class="ic pl"></i></button><span class="cap d">${fd(e.date)}</span></div><blockquote class="pq rv" id="pq" hidden></blockquote><p class="cap snl rv">[show notes]</p><p class="epn ld rv" id="epn" data-s="${e.slug}">&nbsp;</p><ul class="tags cap">${(e.tags||[]).map(t=>TC[tsl(t)]>1?`<li><a class="u" data-link href="/podcast/tag/${tsl(t)}">${esc(t)}</a></li>`:`<li>${esc(t)}</li>`).join('')}</ul><div class="links cap"><a class="u" href="${SPOTIFY}" target="_blank" rel="noopener">Spotify &rarr;&#xFE0E;</a><a class="u" href="${APPLE}" target="_blank" rel="noopener">Apple<span class="dsk"> Podcasts</span> &rarr;&#xFE0E;</a><a class="u" href="${PATREON}" target="_blank" rel="noopener">Patreon &rarr;&#xFE0E;</a></div></article>`},
 tag:s=>{const t=tagName(s);return `<div class="wrap"><p class="cap"><a class="u" data-link href="/podcast">&larr;&#xFE0E; all episodes</a></p><h2 class="ept">${esc(t)}</h2><ul class="list">${D.episodes.map((e,i)=>(e.tags||[]).some(x=>tsl(x)===s)?epLi(e,i):'').join('')}</ul></div>`},
 music:()=>`<h1 class="tw-page-head">(music)</h1>`+mxApp(),
+guides:()=>`<h1 class="tw-page-head">(guides)</h1><section class="shopv">${ShopKit.html({imgBase:'/img/shop/',href:i=>'/guides/'+i,backHref:'/guides',backLabel:'Back to guides',linkAttr:' data-link'})}</section>`,
+guideItem:r=>`<h1 class="tw-page-head">(guides)</h1><section class="shopv">${ShopKit.html({imgBase:'/img/shop/',id:r.slice(7),href:i=>'/guides/'+i,backHref:'/guides',backLabel:'Back to guides',linkAttr:' data-link'})}</section>`,
 shopGrid:()=>`<div id="shopgrid" class="grid"><p class="cap note" style="grid-column:1/-1">[loading]</p></div>`,
 shop:()=>shopLocked()?`<h1 class="tw-page-head">(shop)</h1><section class="soon"><svg class="sarch" viewBox="0 0 400 150" aria-label="Coming soon"><defs><path id="sa" d="M50,140 A150,120 0 0,1 350,140"/></defs><text fill="currentColor" font-size="24" font-weight="500" letter-spacing="9" text-anchor="middle"><textPath href="#sa" startOffset="50%">COMING SOON</textPath></text></svg><p class="cap" style="opacity:.8;margin-top:22px">[merch is in the oven]</p><form id="gate" class="cap" autocomplete="off"><input id="gpw" type="password" aria-label="Password" placeholder="password"><button type="submit" aria-label="Enter">&rarr;&#xFE0E;</button></form><p id="gmsg" class="cap" aria-live="polite"></p></section>`:`<section class="head hmin"><h1 class="word">(shop)</h1></section>`+V.shopGrid(),
 nf:()=>`<section class="nf"><h1 class="word">(lost)</h1><p class="cap">[this page isn't here]</p><p class="cap"><a class="u" data-link href="/">back home &rarr;&#xFE0E;</a></p></section>`,
@@ -1192,9 +1255,9 @@ function flipStart(){clearTimeout(flipT);const el=document.getElementById('flip'
 // GoatCounter (loads only when a code is set in config.js)
 if(CFG.goatcounter){window.goatcounter={no_onload:true};const g=document.createElement('script');g.async=true;g.src='//gc.zgo.at/count.js';g.dataset.goatcounter=`https://${CFG.goatcounter}.goatcounter.com/count`;g.onload=()=>gcCount();document.head.appendChild(g)}
 function gcCount(){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:location.pathname+location.hash,title:document.title})}
-const META={nf:['Not found / SUSA','This page is not here.'],home:['Subtle Urban Sex Appeal','Writing, podcast and music from Malik Saaka.'],writing:['Writing / SUSA','Essays by Malik Saaka.'],podcast:['Podcast / SUSA','Subtle Urban Sex Appeal, the podcast.'],music:['Music / SUSA','Music by Malik Saaka (fka SXYLK).'],shop:['Shop / SUSA','SUSA merch.'],about:['About / SUSA','About Malik Saaka and SUSA.']};
+const META={nf:['Not found / SUSA','This page is not here.'],home:['Subtle Urban Sex Appeal','Writing, podcast and music from Malik Saaka.'],writing:['Writing / SUSA','Essays by Malik Saaka.'],podcast:['Podcast / SUSA','Subtle Urban Sex Appeal, the podcast.'],music:['Music / SUSA','Music by Malik Saaka (fka SXYLK).'],shop:['Shop / SUSA','SUSA merch.'],guides:['Guides / SUSA','Guides on running Claude and Grok Bot together as one working system.'],about:['About / SUSA','About Malik Saaka and SUSA.']};
 const SITE='https://subtleurbansexappeal.com',SERIES={'@type':'PodcastSeries','name':'Subtle Urban Sex Appeal','url':SITE+'/podcast','author':{'@type':'Person','name':'Malik Saaka'},'sameAs':[SPOTIFY,APPLE]};
-function metaFor(r){if(META[r])return META[r];const m=r.match(/^podcast\/tag\/(.+)$/);if(m){const t=tagName(m[1]),n=D.episodes.filter(e=>(e.tags||[]).some(x=>tsl(x)===m[1])).length;return [t+' / SUSA Podcast',`Subtle Urban Sex Appeal episodes about ${t}: ${n} episode${n>1?'s':''} from Malik Saaka's podcast, with notes and audio.`]}
+function metaFor(r){if(META[r])return META[r];if(/^guides\//.test(r)){const t=ShopKit.title(r.slice(7));return [t+' / SUSA Guides','Guides on running Claude and Grok Bot together as one working system.']}const m=r.match(/^podcast\/tag\/(.+)$/);if(m){const t=tagName(m[1]),n=D.episodes.filter(e=>(e.tags||[]).some(x=>tsl(x)===m[1])).length;return [t+' / SUSA Podcast',`Subtle Urban Sex Appeal episodes about ${t}: ${n} episode${n>1?'s':''} from Malik Saaka's podcast, with notes and audio.`]}
  if(r==='podcast/archive')return ['All episodes / SUSA Podcast',`Every episode of Subtle Urban Sex Appeal, the podcast from Malik Saaka: all ${D.episodes.length} episodes with notes and audio, newest first.`];const e=epOf(r),n=NOTES&&NOTES[e.slug];return [clean(e.title)+' / SUSA Podcast',n?n.desc:`${clean(e.title)}, an episode of Subtle Urban Sex Appeal, the podcast from Malik Saaka.`]}
 const epOf=r=>{const m=r.match(/^podcast\/([^/]+)$/);return m&&D.episodes.find(e=>e.slug===m[1])};
 function setLD(r){let el=document.getElementById('ld');if(!el){el=document.createElement('script');el.type='application/ld+json';el.id='ld';document.head.appendChild(el)}
@@ -1203,15 +1266,15 @@ function setLD(r){let el=document.getElementById('ld');if(!el){el=document.creat
  el.textContent=j?JSON.stringify(j):''}
 function setMeta(r){const [t,d]=metaFor(r);setLD(r);document.title=t;[['meta[name=description]',d],['meta[property="og:title"]',t],['meta[property="og:description"]',d],['meta[name="twitter:title"]',t],['meta[name="twitter:description"]',d]].forEach(([q,v])=>{const m=document.querySelector(q);if(m)m.setAttribute('content',v)});
  const u=document.querySelector('meta[property="og:url"]');if(u)u.setAttribute('content',SITE+(r==='home'?'/':'/'+r));let c=document.querySelector('link[rel=canonical]');if(!c){c=document.createElement('link');c.rel='canonical';document.head.appendChild(c)}c.href=SITE+(r==='home'?'/':'/'+r)}
-const ORDER=['home','writing','podcast','music','shop','about'],PATH=r=>r==='home'?'/':'/'+r;let CUR='home',CURR='';
+const ORDER=['home','writing','podcast','music','shop','guides','about'],PATH=r=>r==='home'?'/':'/'+r;let CUR='home',CURR='';
 const nb=d=>ORDER[(ORDER.indexOf(CUR)+d+ORDER.length)%ORDER.length];
 const RM=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;let navDir=0,busy=false;
 function step(d){if(busy)return;navDir=d;go(PATH(nb(d)))}
 const HASH=!/^https?:/.test(location.protocol);
-function route(){const dir=navDir;navDir=0;let r=(HASH?location.hash.slice(1):location.pathname).replace(/^\/+|\/+$/g,'').replace(/\.html$/,'')||'home';if(r==='index')r='home';if(r==='archive')r='podcast/archive';const pr=r.match(/^podcast\/(?:tag\/)?([^/]+)$/);if(pr&&r!=='podcast/archive'&&!(epOf(r)||(/^podcast\/tag\//.test(r)&&tagName(pr[1]))))r='nf';if(!pr&&(!V[r]||['ep','tag','archive','shopGrid'].includes(r)))r='nf';
+function route(){const dir=navDir;navDir=0;let r=(HASH?location.hash.slice(1):location.pathname).replace(/^\/+|\/+$/g,'').replace(/\.html$/,'')||'home';if(r==='index')r='home';if(r==='archive')r='podcast/archive';const pr=r.match(/^podcast\/(?:tag\/)?([^/]+)$/);if(pr&&r!=='podcast/archive'&&!(epOf(r)||(/^podcast\/tag\//.test(r)&&tagName(pr[1]))))r='nf';const gi=r.match(/^guides\/([a-z0-9-]+)$/);if(gi&&!ShopKit.isId(gi[1]))r='nf';if(!pr&&!gi&&(!V[r]||['ep','tag','archive','shopGrid','guideItem'].includes(r)))r='nf';
  const app=$('#app');if(!RM()&&app.innerHTML){busy=true;app.className='out-l';setTimeout(()=>{busy=false;render(r,1)},240);return}render(r,0)}
-function render(r,dir){const app=$('#app');const sub=r==='nf'?null:r.match(/^podcast\/(tag\/)?(.+)$/);CUR=sub?'podcast':r;
- document.body.dataset.r=CUR;CURR=r;app.innerHTML=sub?(sub[1]?V.tag(sub[2]):sub[2]==='archive'?V.archive():V.ep(sub[2])):V[r]();if(sub&&!sub[1]&&sub[2]!=='archive'){if(NOTES)fillNote();else notesLoad().then(()=>{if(CURR===r){fillNote();setMeta(r)}})}app.className=dir?(dir>0?'in-l':'in-r'):'';$('#sl').innerHTML='&larr;&#xFE0E; '+nb(-1);$('#sr').innerHTML=nb(1)+' &rarr;&#xFE0E;';scroll5();
+function render(r,dir){const app=$('#app');const sub=r==='nf'?null:r.match(/^podcast\/(tag\/)?(.+)$/);CUR=sub?'podcast':/^guides\//.test(r)?'guides':r;
+ document.body.dataset.r=CUR;CURR=r;app.innerHTML=sub?(sub[1]?V.tag(sub[2]):sub[2]==='archive'?V.archive():V.ep(sub[2])):(/^guides\//.test(r)?V.guideItem(r):V[r]());if(sub&&!sub[1]&&sub[2]!=='archive'){if(NOTES)fillNote();else notesLoad().then(()=>{if(CURR===r){fillNote();setMeta(r)}})}app.className=dir?(dir>0?'in-l':'in-r'):'';$('#sl').innerHTML='&larr;&#xFE0E; '+nb(-1);$('#sr').innerHTML=nb(1)+' &rarr;&#xFE0E;';scroll5();
  document.querySelectorAll('#nav a[data-link]').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='/'+CUR));
  $('#hd').classList.remove('open');document.documentElement.classList.remove('mopen');$('#tog').setAttribute('aria-expanded','false');$('#tog .lbl').textContent='Menu';document.querySelectorAll('#nav a').forEach(x=>x.tabIndex=-1);scrollTo(0,0);if(typeof ui==='function')ui();if(document.getElementById('shopgrid'))shopLoad();setMeta(r);flipStart();gcCount();reveal();mxMount();ampInit();if(window.TidalWorld){if(document.getElementById('twStage'))TidalWorld.mount();else TidalWorld.unmount()}}
 // ===== v2: SUSA player (Winamp-style) with Web Audio EQ =====
